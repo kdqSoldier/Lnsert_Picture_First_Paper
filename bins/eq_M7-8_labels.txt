@@ -1,0 +1,4 @@
+# lon lat label
+99.49100 33.49800 M7.6 1947_Qinghai_Sichuan_border_region
+102.49300 37.66600 M7.7 1927_Wuwei
+105.55400 36.35800 M7.9 1920_Baiyin_mainshock

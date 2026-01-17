@@ -1,0 +1,4 @@
+S 0.4c c 0.4c #f1c40f 0.25p,black 0.8c M>5
+S 0.4c c 0.42c #e67e22 0.25p,black 0.8c M¡Ý6
+S 0.4c c 0.44c #ab1d22 0.25p,black 0.8c M¡Ý7
+S 0.25c - 0.6c - 0.8p,black,- 0.8c Swath Profile

@@ -1,0 +1,34 @@
+### AL ###
+.vscode/
+.alcache/
+.alpackages/
+.snapshots/
+.output/
+*.app
+rad.json
+*.g.xlf
+*.flf
+TestResults.xml
+
+### GMT / Geophysics ###
+*.grd
+*.nc
+*.tif
+*.tiff
+
+### Archives ###
+*.zip
+*.7z
+
+### Large data / summaries ###
+数据汇总/
+
+### Python ###
+__pycache__/
+*.pyc
+
+### Outputs (optional, 看你需不需要版本管理) ###
+#draw_output/
+
+# PS文件
+*.psd

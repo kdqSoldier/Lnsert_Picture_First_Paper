@@ -1,0 +1,696 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2025-07-25T17:02:06.261Z,38.2331,103.8304,10,4.7,mb,178,74,2.275,0.64,us,us6000qv65,2025-08-19T15:12:28.040Z,"110 km ENE of Wuwei, China",earthquake,8.1,1.828,0.04,190,reviewed,us,us
+2025-06-27T04:25:53.731Z,34.4403,98.9489,10,5.1,mb,82,64,4.171,0.79,us,us7000q91k,2025-09-04T20:40:00.040Z,"200 km W of Oula Xiuma, China",earthquake,4.8,1.738,0.04,200,reviewed,us,us
+2025-05-21T23:16:50.690Z,34.3547,104.6723,10,4.2,mb,25,96,5.761,0.62,us,us6000qi60,2025-08-13T15:14:27.040Z,"20 km W of Qiushan, China",earthquake,14.14,1.926,0.132,16,reviewed,us,us
+2025-03-16T21:25:50.790Z,33.1005,98.7334,10,4.3,mb,40,95,4.989,0.64,us,us6000pz7y,2025-05-17T19:19:59.040Z,"244 km WSW of Muxihe, China",earthquake,12.64,1.923,0.088,36,reviewed,us,us
+2025-02-20T12:04:37.468Z,38.487,106.4071,10,4.4,mb,47,56,3.326,0.64,us,us7000pexp,2025-08-30T12:41:27.711Z,"1 km SSW of Jingui, China",earthquake,8.66,1.895,0.098,30,reviewed,us,us
+2025-01-19T21:07:51.098Z,33.1411,102.6862,24.177,4.7,mb,88,41,2.929,0.58,us,us6000pl4q,2025-03-29T22:12:44.040Z,"60 km ESE of Cairima, China",earthquake,7.97,5.088,0.071,61,reviewed,us,us
+2025-01-02T08:43:31.668Z,38.5811,106.0888,10,4.8,mb,72,45,3.241,0.49,us,us6000ph1g,2025-09-06T12:51:03.479Z,"13 km SW of Nanliang Nongchang, China",earthquake,6.01,1.874,0.077,52,reviewed,us,us
+2025-01-02T02:01:17.200Z,38.5149,106.2362,10,4.8,mww,110,42,3.261,0.7,us,us6000pgzd,2025-09-07T01:16:13.408Z,"6 km NNW of Yinchuan, China",earthquake,8.02,1.87,0.086,13,reviewed,us,us
+2024-04-25T17:26:05.932Z,39.2217,109.666,10,4.2,mb,31,86,5.083,0.71,us,us6000mtt5,2024-07-02T22:12:48.040Z,"44 km SSW of Ordos, China",earthquake,11.06,1.917,0.118,20,reviewed,us,us
+2024-04-14T18:16:26.346Z,37.7619,101.1372,6.441,4.9,mb,72,42,10.185,0.65,us,us7000mc2b,2024-06-17T02:15:35.040Z,"37 km ENE of Mole, China",earthquake,8.54,4.765,0.041,190,reviewed,us,us
+2023-12-31T14:27:38.085Z,36.7658,104.9864,10,4.9,mww,98,44,1.318,0.7,us,us6000m0ty,2024-03-02T21:39:34.040Z,"76 km ENE of Baiyin, China",earthquake,6.16,1.786,0.098,10,reviewed,us,us
+2023-12-20T20:02:13.697Z,35.7865,102.8092,10,4.6,mb,121,51,0.74,0.64,us,us7000lkg8,2024-02-27T22:57:02.040Z,"41 km WNW of Linxia Chengguanzhen, China",earthquake,5.77,1.856,0.055,99,reviewed,us,us
+2023-12-18T16:59:39.332Z,35.7405,102.8306,10,4.5,mb,51,86,0.735,0.62,us,us7000ljx0,2024-02-27T22:57:00.040Z,"37 km WNW of Linxia Chengguanzhen, China",earthquake,6.84,1.896,0.096,32,reviewed,us,us
+2023-12-18T16:56:52.025Z,35.753,102.8633,10,4.2,mb,45,54,0.706,0.77,us,us7000ljwz,2024-02-27T22:57:00.040Z,"35 km WNW of Linxia Chengguanzhen, China",earthquake,4.43,1.888,0.104,26,reviewed,us,us
+2023-12-18T16:43:11.583Z,35.6746,102.8323,10,4.5,mb,38,64,0.756,0.75,us,us6000m15b,2024-02-27T22:56:56.040Z,"32 km NNW of Qu’ao, China",earthquake,4.86,1.762,0.128,18,reviewed,us,us
+2023-12-18T16:36:18.488Z,35.7452,102.8142,10,4.6,mb,113,38,0.746,0.66,us,us7000ljww,2024-02-27T22:57:00.040Z,"38 km WNW of Linxia Chengguanzhen, China",earthquake,5.57,1.83,0.062,78,reviewed,us,us
+2023-12-18T16:24:50.386Z,35.7476,102.836,10,4.6,mb,86,38,0.729,0.73,us,us7000ljwu,2024-02-27T22:57:00.040Z,"37 km WNW of Linxia Chengguanzhen, China",earthquake,5.52,1.823,0.07,61,reviewed,us,us
+2023-12-18T15:59:30.352Z,35.7386,102.8149,12,5.9,mww,157,12,0.748,0.82,us,us7000ljvg,2025-08-20T11:04:14.371Z,"38 km WNW of Linxia Chengguanzhen, China",earthquake,5.44,1.764,0.052,35,reviewed,us,us
+2023-11-30T11:25:39.577Z,40.2959,105.9751,10,4.7,mb,83,45,4.69,0.51,us,us7000lerp,2024-02-06T21:53:54.040Z,"98 km NW of Wuhai, China",earthquake,7.17,1.862,0.069,64,reviewed,us,us
+2023-11-24T05:33:13.799Z,38.1302,106.0063,10,4.6,mb,51,57,2.851,0.45,us,us6000lqeb,2025-08-14T02:12:10.450Z,"2 km ESE of Yuquanying, China",earthquake,8.28,1.904,0.095,33,reviewed,us,us
+2023-11-18T09:48:34.028Z,36.6538,106.6148,10,4.2,mb,26,95,2.459,0.54,us,us6000lpay,2024-01-26T16:37:52.040Z,"77 km NNE of Guyuan, China",earthquake,8.29,1.912,0.128,17,reviewed,us,us
+2023-09-17T02:00:26.167Z,34.5365,99.0366,10,4.3,mb,44,68,4.067,1.15,us,us7000kw9h,2023-12-02T23:01:06.040Z,"194 km W of Oula Xiuma, China",earthquake,5.82,1.834,0.125,20,reviewed,us,us
+2023-03-15T03:38:34.159Z,37.8371,101.406,13.725,4.2,mb,49,88,10.089,0.67,us,us7000jjzz,2023-05-20T23:20:24.040Z,"41 km N of Qingshizui, China",earthquake,9.52,4.704,0.098,29,reviewed,us,us
+2023-02-26T09:30:08.142Z,37.6776,101.315,10,4.3,mb,26,107,2.569,0.48,us,us7000jhnf,2024-01-18T19:24:10.358Z,"25 km NNW of Qingshizui, China",earthquake,5.27,1.91,0.142,14,reviewed,us,us
+2023-01-22T22:08:26.786Z,38.5293,99.0858,11.284,4.2,mb,37,50,10.717,0.36,us,us7000j6a5,2023-04-11T18:51:53.040Z,"126 km WSW of Zhangye, China",earthquake,10.11,5.149,0.131,16,reviewed,us,us
+2023-01-05T04:27:40.153Z,37.9093,101.1674,12.321,4.8,mb,63,44,2.811,0.69,us,us7000j27u,2023-03-11T22:51:40.040Z,"111 km SW of Jinchang, China",earthquake,8.27,4.363,0.061,85,reviewed,us,us
+2022-12-27T03:30:11.565Z,37.9258,101.157,10,4.6,mb,84,42,2.828,0.74,us,us6000jbwl,2023-03-07T18:59:52.040Z,"110 km SW of Jinchang, China",earthquake,8.52,1.861,0.074,55,reviewed,us,us
+2022-12-22T02:47:03.461Z,35.5858,99.0266,10,4.9,mww,68,47,3.814,0.52,us,us6000jazu,2023-02-28T23:06:42.040Z,"271 km WSW of Xining, China",earthquake,7.99,1.827,0.098,10,reviewed,us,us
+2022-12-10T13:47:40.336Z,37.8416,101.2249,10,4.9,mb,38,82,20.576,0.7,us,us6000j8f7,2023-02-18T22:04:01.040Z,"112 km SW of Jinchang, China",earthquake,11.85,1.905,0.08,54,reviewed,us,us
+2022-09-12T13:20:16.002Z,37.7805,101.3202,10,4.7,mb,73,102,10.714,0.44,us,us7000i7cy,2022-11-19T23:02:46.040Z,"110 km SW of Jinchang, China",earthquake,10.54,1.866,0.064,80,reviewed,us,us
+2022-09-10T02:01:08.385Z,37.8247,101.302,10,4.2,mb,38,74,2.676,0.61,us,us6000iill,2022-11-19T23:02:12.040Z,"108 km SW of Jinchang, China",earthquake,4.26,1.897,0.121,20,reviewed,us,us
+2022-08-31T05:58:23.116Z,37.3987,102.7871,10,4.3,mb,33,91,1.614,0.73,us,us7000i3x9,2022-11-06T04:37:04.040Z,"60 km SSE of Wuwei, China",earthquake,9.32,1.9,0.148,13,reviewed,us,us
+2022-08-15T08:30:37.527Z,38.4773,99.133,10,4.9,mww,138,33,4.426,0.45,us,us6000iayj,2022-10-28T02:26:06.040Z,"125 km WSW of Zhangye, China",earthquake,7.65,1.829,0.098,10,reviewed,us,us
+2022-08-07T21:00:07.888Z,37.8149,100.9752,10,4,mb,21,86,2.863,0.82,us,us6000ibcw,2022-10-21T23:18:56.040Z,"131 km SW of Jinchang, China",earthquake,8.95,1.919,0.231,5,reviewed,us,us
+2022-07-13T04:06:58.128Z,36.061,106.0128,10,4.2,mb,25,96,6.464,0.72,us,us7000hset,2022-09-24T21:25:47.040Z,"84 km NW of Pingliang, China",earthquake,10.5,1.9,0.215,6,reviewed,us,us
+2022-06-09T03:00:58.587Z,36.7374,105.4025,10,4.3,mb,30,68,1.583,0.41,us,us7000hhbt,2022-08-13T21:52:07.040Z,"112 km E of Baiyin, China",earthquake,5.6,1.9,0.142,14,reviewed,us,us
+2022-06-01T06:53:46.521Z,34.5109,98.8979,10,4.1,mb,35,68,4.183,0.87,us,us7000he0q,2022-08-06T22:13:12.040Z,"Southern Qinghai, China",earthquake,5.5,1.8,0.13,16,reviewed,us,us
+2022-05-05T04:02:11.370Z,40.7333,105.6078,18.98,4.5,mb,48,57,5,0.53,us,us7000h76w,2022-07-09T21:40:02.040Z,"150 km W of Bayan Nur, China",earthquake,6.9,3.9,0.08,45,reviewed,us,us
+2022-04-23T14:07:03.920Z,37.7949,101.4389,10,4.8,mb,46,86,10.67,0.7,us,us6000hfup,2022-08-09T06:28:22.219Z,"102 km SW of Jinchang, China",earthquake,6.1,1.9,0.052,114,reviewed,us,us
+2022-03-18T19:19:08.663Z,40.2014,103.1055,10,4.3,mb,,51,4.263,0.51,us,us7000gwnq,2022-05-27T14:55:45.040Z,"204 km NNE of Jinchang, China",earthquake,5.9,1.8,0.097,33,reviewed,us,us
+2022-03-15T13:11:02.594Z,37.8791,101.2676,10,4.2,mb,,52,2.732,0.94,us,us6000h4q0,2022-05-27T14:55:26.040Z,"106 km SW of Jinchang, China",earthquake,9,1.9,0.121,22,reviewed,us,us
+2022-03-09T18:40:36.167Z,37.7998,101.4619,10,4.5,mb,,72,2.567,0.95,us,us6000h3dm,2022-05-14T21:52:26.040Z,"100 km SW of Jinchang, China",earthquake,7.7,1.9,0.067,65,reviewed,us,us
+2022-03-07T14:35:28.213Z,37.7286,101.4129,10,4.7,mb,,45,2.545,0.42,us,us6000h2r6,2022-05-14T21:52:20.040Z,"109 km WSW of Wuwei, China",earthquake,7.3,1.9,0.057,100,reviewed,us,us
+2022-02-21T22:46:00.873Z,34.574,98.9663,10,4.6,mb,,53,4.107,0.62,us,us7000gmtm,2022-05-04T13:39:30.040Z,"Southern Qinghai, China",earthquake,6.2,1.8,0.07,60,reviewed,us,us
+2022-02-02T18:26:31.749Z,37.8674,101.4533,10,4.1,mb,,81,2.62,0.9,us,us7000ghd0,2022-04-15T17:57:14.040Z,"95 km SW of Jinchang, China",earthquake,8.4,1.9,0.114,21,reviewed,us,us
+2022-01-26T19:15:27.748Z,37.8607,101.0925,10,4.3,mb,,54,2.822,1.02,us,us7000gfcd,2022-04-09T20:19:08.040Z,"119 km SW of Jinchang, China",earthquake,3.6,1.9,0.113,22,reviewed,us,us
+2022-01-12T16:18:02.501Z,37.8337,101.5694,10,4.3,mb,,50,2.532,0.78,us,us7000gbdc,2022-03-19T22:07:53.040Z,"92 km SW of Jinchang, China",earthquake,5.7,1.9,0.082,42,reviewed,us,us
+2022-01-12T13:01:55.973Z,37.7163,101.4294,10,5,mb,,37,2.528,0.44,us,us7000gbb0,2022-03-19T22:07:53.040Z,"108 km WSW of Wuwei, China",earthquake,7,1.9,0.048,142,reviewed,us,us
+2022-01-12T12:16:19.687Z,37.7788,101.3498,10,4.9,mb,,35,10.708,0.58,us,us7000gbau,2022-03-19T22:07:52.040Z,"109 km SW of Jinchang, China",earthquake,5.8,1.9,0.061,83,reviewed,us,us
+2022-01-12T10:20:43.155Z,37.6825,101.4046,10,5.1,mww,,33,9.979,0.55,us,us7000gba0,2022-03-19T22:07:52.040Z,"111 km WSW of Wuwei, China",earthquake,7.1,1.6,0.075,17,reviewed,us,us
+2022-01-11T21:06:57.887Z,37.7753,101.243,10,4.4,mb,,82,2.676,1.04,us,us7000gb36,2022-03-19T22:07:48.040Z,"115 km SW of Jinchang, China",earthquake,5.8,1.9,0.114,22,reviewed,us,us
+2022-01-09T22:18:08.870Z,37.8592,101.151,10,4.2,mb,,103,2.786,0.6,us,us7000gcyr,2022-03-19T22:07:33.040Z,"115 km SW of Jinchang, China",earthquake,9.7,1.9,0.141,14,reviewed,us,us
+2022-01-08T06:30:07.836Z,37.7706,101.3456,10,4.5,mb,,89,10.717,0.61,us,us7000ga4x,2022-06-23T19:19:34.362Z,"Qinghai, China",earthquake,4.2,1.9,0.101,29,reviewed,us,us
+2022-01-07T20:45:24.409Z,37.8723,101.1333,10,4.2,mb,,51,2.805,0.76,us,us7000gcnr,2022-03-12T22:19:24.040Z,"116 km SW of Jinchang, China",earthquake,7.7,1.7,0.115,25,reviewed,us,us
+2022-01-07T20:18:39.625Z,37.8014,101.5655,10,4.1,mb,,114,2.511,0.55,us,us7000gcnq,2022-03-12T22:19:24.040Z,"94 km W of Wuwei, China",earthquake,9.7,1.9,0.135,15,reviewed,us,us
+2022-01-07T18:09:06.989Z,37.7592,101.1086,10,5.1,mb,,35,2.746,0.67,us,us7000ga05,2022-08-06T14:56:59.567Z,"125 km SW of Jinchang, China",earthquake,5.9,1.8,0.051,135,reviewed,us,us
+2022-01-07T17:55:20.954Z,37.811,101.1631,10,5.2,mb,,72,2.747,0.81,us,us7000gcnx,2022-03-12T22:19:24.040Z,"118 km SW of Jinchang, China",earthquake,5.6,1.8,0.082,56,reviewed,us,us
+2022-01-07T17:45:30.809Z,37.8283,101.29,13,6.6,mww,,13,2.685,0.69,us,us7000g9zq,2024-07-06T12:21:39.007Z,"northern Qinghai, China",earthquake,7,1.7,0.08,15,reviewed,us,us
+2021-12-06T06:26:53.377Z,34.1638,100.4546,10,4.8,mb,,38,3.203,0.6,us,us6000g9ev,2022-08-06T18:16:32.906Z,"297 km SSW of Xining, China",earthquake,7.3,1.8,0.077,54,reviewed,us,us
+2021-11-28T21:52:45.640Z,34.4478,99.0712,10,4.1,mb,,59,4.074,0.81,us,us7000fxtx,2022-02-05T23:04:29.040Z,"Southern Qinghai, China",earthquake,5.6,1.8,0.135,15,reviewed,us,us
+2021-11-18T12:42:43.596Z,37.6897,103.0066,10,4.2,mb,,69,9.145,1.39,us,us7000fv2t,2022-01-22T20:52:02.040Z,"42 km SE of Wuwei, China",earthquake,9.5,2,0.187,8,reviewed,us,us
+2021-09-04T20:03:55.813Z,33.0835,103.8163,10,4.3,mb,,111,2.867,0.44,us,us7000fa1m,2021-11-17T17:21:33.040Z,"168 km NNW of Jiangyou, China",earthquake,9.4,1.8,0.2,7,reviewed,us,us
+2021-07-12T16:48:26.345Z,38.6221,99.6521,10,4.4,mb,,44,4.18,0.62,us,us6000eunq,2021-09-17T22:49:54.040Z,"77 km WSW of Zhangye, China",earthquake,7.4,1.9,0.074,54,reviewed,us,us
+2021-07-07T10:01:21.121Z,34.4804,98.9185,10,4.4,mb,,46,8.145,0.54,us,us7000ejax,2021-09-10T20:08:10.040Z,"Southern Qinghai, China",earthquake,9.8,1.9,0.114,22,reviewed,us,us
+2021-07-07T07:27:11.897Z,34.4957,98.8989,10,4.6,mb,,38,4.188,0.93,us,us7000eja7,2021-09-10T20:08:10.040Z,"Southern Qinghai, China",earthquake,7.6,1.8,0.069,63,reviewed,us,us
+2021-07-04T21:48:30.521Z,32.9708,98.8816,15.01,4,mb,,40,7.389,0.9,us,us7000eiqs,2021-09-10T20:08:17.040Z,"259 km NE of Qamdo, China",earthquake,8.6,5.3,0.138,14,reviewed,us,us
+2021-06-24T04:51:42.694Z,34.4243,101.7533,18.46,4.2,mb,,108,7.744,0.79,us,us6000eqv3,2021-08-27T18:58:46.040Z,"186 km SW of Linxia Chengguanzhen, China",earthquake,8.2,5.8,0.176,9,reviewed,us,us
+2021-05-27T13:06:07.675Z,34.4724,99.1057,10,5.1,mww,,27,10.869,0.7,us,us6000ef2t,2021-07-31T22:10:16.040Z,"Southern Qinghai, China",earthquake,8.9,1.8,0.089,12,reviewed,us,us
+2021-05-24T14:15:21.400Z,34.5444,98.8106,10,4.7,mb,,58,4.238,0.63,us,us7000e5s5,2021-07-31T22:09:17.040Z,"Southern Qinghai, China",earthquake,8.8,1.9,0.079,52,reviewed,us,us
+2021-05-23T07:24:32.777Z,34.4011,99.0711,10,4.2,mb,,91,8.208,0.86,us,us7000e5gc,2021-07-31T22:08:48.040Z,"Southern Qinghai, China",earthquake,6.2,1.9,0.141,14,reviewed,us,us
+2021-05-23T03:46:56.356Z,34.6109,98.9669,10,4.1,mb,,177,10.911,0.6,us,us7000e5fn,2021-07-31T22:08:45.040Z,"Southern Qinghai, China",earthquake,13.5,2,0.214,6,reviewed,us,us
+2021-05-22T07:29:38.296Z,34.6345,98.8063,10,4,mb,,61,4.21,0.8,us,us6000ef6h,2021-07-31T22:08:27.040Z,"Southern Qinghai, China",earthquake,9.8,1.9,0.125,18,reviewed,us,us
+2021-05-22T07:06:23.721Z,34.5353,98.8874,10,4.9,mb,,36,8.154,0.6,us,us7000e59f,2021-07-31T22:08:27.040Z,"Southern Qinghai, China",earthquake,2.7,1.9,0.085,43,reviewed,us,us
+2021-05-22T04:03:38.047Z,35.7563,99.0616,10,4.2,mb,,54,3.769,0.81,us,us7000e58r,2021-07-31T22:08:24.040Z,"260 km WSW of Xining, China",earthquake,6.1,1.9,0.121,19,reviewed,us,us
+2021-05-22T03:30:47.680Z,34.2474,100.8578,10,4.7,mb,,42,2.884,1.15,us,us7000e58n,2021-07-31T22:08:24.040Z,"261 km SW of Linxia Chengguanzhen, China",earthquake,8.2,1.8,0.089,38,reviewed,us,us
+2021-05-22T02:38:45.872Z,34.5476,98.9375,10,5.1,mb,,30,4.139,0.99,us,us7000e587,2021-07-31T22:08:22.040Z,"Southern Qinghai, China",earthquake,5.8,1.5,0.053,115,reviewed,us,us
+2021-05-21T21:09:12.279Z,34.4304,99.2279,10,4,mb,,44,3.962,0.67,us,us6000ef3v,2021-07-31T22:08:14.040Z,"Southern Qinghai, China",earthquake,5.2,1.8,0.119,19,reviewed,us,us
+2021-05-21T19:03:08.243Z,34.4065,99.058,10,4.9,mb,,37,4.1,0.94,us,us7000e557,2021-07-31T22:08:11.040Z,"Southern Qinghai, China",earthquake,7.8,1.8,0.057,98,reviewed,us,us
+2021-05-21T18:50:59.841Z,34.6594,98.903,10,4.4,mb,,67,4.127,0.62,us,us6000ef3d,2021-07-31T22:08:10.040Z,"Southern Qinghai, China",earthquake,8,1.9,0.081,44,reviewed,us,us
+2021-05-21T18:43:30.522Z,34.6893,99.1086,10,4.2,mb,,58,3.957,0.99,us,us6000ef3e,2021-07-31T22:08:10.040Z,"Southern Qinghai, China",earthquake,9.8,1.9,0.186,11,reviewed,us,us
+2021-05-21T18:30:32.162Z,34.6132,99.0816,10,4.5,mb,,48,4.005,0.85,us,us6000ef4d,2021-07-31T22:08:09.040Z,"Southern Qinghai, China",earthquake,7.5,1.7,0.205,7,reviewed,us,us
+2021-05-21T18:25:05.472Z,34.4608,99.104,10,4.7,mb,,68,4.044,0.62,us,us6000ef4b,2021-07-31T22:08:08.040Z,"Southern Qinghai, China",earthquake,6.4,1.8,0.123,21,reviewed,us,us
+2021-05-21T18:22:54.493Z,34.6021,99.0034,10,4.3,mb,,73,4.069,0.91,us,us6000ef4j,2021-07-31T22:08:08.040Z,"Southern Qinghai, China",earthquake,8.9,1.6,0.153,14,reviewed,us,us
+2021-05-21T18:22:21.344Z,34.3861,98.7477,10,4.6,mb,,44,4.345,0.63,us,us6000ef3a,2021-07-31T22:08:08.040Z,"Southern Qinghai, China",earthquake,9,1.9,0.146,15,reviewed,us,us
+2021-05-21T18:15:10.026Z,34.5192,99.048,10,4.9,mb,,55,4.065,0.66,us,us6000ef47,2021-07-31T22:08:07.040Z,"Southern Qinghai, China",earthquake,9.7,1.9,0.099,34,reviewed,us,us
+2021-05-21T18:13:01.128Z,34.4808,99.0805,10,5.5,mb,,43,4.054,0.73,us,us6000ef4i,2021-07-31T22:08:07.040Z,"Southern Qinghai, China",earthquake,9,1.9,0.093,45,reviewed,us,us
+2021-03-10T18:18:08.840Z,39.1608,109.8636,10,4.2,mb,,104,4.945,0.87,us,us7000dhwt,2021-05-21T19:49:08.040Z,"50 km S of Ordos, China",earthquake,5.2,1.9,0.146,13,reviewed,us,us
+2021-01-23T02:59:06.025Z,40.6555,109.5798,10,4.2,mb,,131,5.074,1.05,us,us7000d2lb,2021-04-13T17:07:10.040Z,"37 km WNW of Baotou, China",earthquake,4.8,1.9,0.186,8,reviewed,us,us
+2021-01-14T09:22:00.700Z,36.0905,104.0101,10,4.5,mb,,149,7.397,0.6,us,us7000d2e6,2021-03-20T21:25:38.040Z,"15 km ENE of Lanzhou, China",earthquake,8.5,1.9,0.156,14,reviewed,us,us
+2020-12-28T12:46:09.409Z,33.7644,104.5157,10,4.7,mb,,97,2.288,0.47,us,us6000d3nl,2021-03-06T23:19:54.040Z,"82 km SSW of Mawu, China",earthquake,8.1,1.9,0.07,61,reviewed,us,us
+2020-12-14T23:55:38.686Z,38.4683,109.9672,10,4.5,mb,,82,5.056,0.5,us,us7000cs4c,2021-02-20T16:12:43.040Z,"28 km NE of Yulinshi, China",earthquake,6.7,2,0.204,7,reviewed,us,us
+2020-07-12T07:03:28.221Z,33.6219,102.9263,10,4.7,mb,,43,6.501,0.49,us,us7000am76,2020-09-19T20:58:11.040Z,"204 km WSW of Mawu, China",earthquake,9,1.9,0.049,125,reviewed,us,us
+2020-06-21T09:40:07.498Z,33.0765,98.8825,10,4.1,mb,,45,4.902,0.93,us,us7000ac6z,2020-08-30T00:01:21.040Z,"269 km NE of Qamdo, China",earthquake,6.5,1.9,0.145,13,reviewed,us,us
+2020-04-07T01:39:37.624Z,38.2016,99.8121,10,4.5,mb,,61,10.761,0.37,us,us70008wm6,2020-06-21T00:55:13.040Z,"98 km SW of Zhangye, China",earthquake,4.5,1.9,0.098,30,reviewed,us,us
+2020-04-01T12:23:27.116Z,33.1265,98.9089,10,5.4,mww,,31,7.474,0.61,us,us70008kd8,2022-03-10T05:11:46.839Z,"274 km NE of Qamdo, China",earthquake,7.5,1.8,0.08,15,reviewed,us,us
+2020-01-23T15:30:38.375Z,32.9652,98.9452,15.05,4.2,mb,,64,7.435,0.52,us,us60007dwi,2020-04-11T18:20:41.040Z,"263 km NE of Qamdo, China",earthquake,10.3,5.2,0.121,23,reviewed,us,us
+2020-01-23T14:26:30.754Z,33.0798,98.9264,10,4.6,mb,,73,7.468,1.23,us,us60007due,2020-04-11T18:20:41.040Z,"271 km NE of Qamdo, China",earthquake,5.5,1.8,0.096,32,reviewed,us,us
+2020-01-07T14:09:43.947Z,38.5763,100.5849,10,4.4,mb,,95,3.604,0.49,us,us60007c6i,2020-03-21T17:13:29.040Z,"41 km SSE of Zhangye, China",earthquake,7.4,1.9,0.103,27,reviewed,us,us
+2019-12-04T07:52:55.868Z,32.9218,104.6285,10,4.3,mb,,147,3.123,0.96,us,us60006qn2,2020-02-29T19:52:47.040Z,"124 km WNW of Guangyuan, China",earthquake,8.6,1.9,0.217,6,reviewed,us,us
+2019-11-17T04:02:38.590Z,35.1941,102.6786,10,4.6,mb,,58,1.125,1.14,us,us70006bsa,2020-02-07T20:21:53.040Z,"65 km SW of Linxia Chengguanzhen, China",earthquake,7.6,1.8,0.158,12,reviewed,us,us
+2019-10-27T17:56:48.907Z,35.0743,102.6793,10,5.3,mww,,23,7.475,1.04,us,us600063nh,2020-07-10T17:35:15.652Z,"75 km SW of Linxia Chengguanzhen, China",earthquake,7.6,1.8,0.063,24,reviewed,us,us
+2019-09-16T12:54:00.092Z,38.6139,100.3144,10,4.6,mb,,62,3.782,0.35,us,us60005mvf,2019-12-05T18:30:52.040Z,"37 km SSW of Zhangye, China",earthquake,7,1.6,0.077,51,reviewed,us,us
+2019-09-16T12:48:41.484Z,38.5676,100.2466,17.32,5.1,mww,,30,3.789,0.7,us,us70005h0y,2019-12-05T18:31:10.040Z,"44 km SSW of Zhangye, China",earthquake,7.8,3.4,0.078,16,reviewed,us,us
+2019-08-21T17:20:20.069Z,37.5234,102.1187,10,4,mb,,198,10.785,0.4,us,us700058ui,2019-11-08T22:13:51.040Z,"63 km SW of Wuwei, China",earthquake,7.9,2,0.173,9,reviewed,us,us
+2019-08-09T07:23:51.433Z,37.7439,101.4824,10,4.8,mww,,40,9.98,0.7,us,us600052pg,2019-10-29T20:33:47.040Z,"103 km WSW of Wuwei, China",earthquake,7.8,1.9,0.11,8,reviewed,us,us
+2019-05-11T21:55:28.497Z,39.9834,100.2935,10,4.2,mb,,52,8.996,0.74,us,us70003jwh,2019-08-01T17:15:12.040Z,"117 km N of Zhangye, China",earthquake,3.4,1.9,0.08,43,reviewed,us,us
+2019-03-14T05:32:44.138Z,35.0337,101.8413,10,4.9,mb,,37,8.007,0.57,us,us1000jfb1,2019-06-01T21:24:07.040Z,"139 km WSW of Linxia Chengguanzhen, China",earthquake,8.3,1.9,0.055,105,reviewed,us,us
+2018-12-14T05:02:06.900Z,38.3596,104.1647,10,4.4,mb,,63,9.186,0.82,us,us2000ith5,2019-02-16T22:29:08.040Z,"142 km ENE of Wuwei, China",earthquake,8.9,1.9,0.095,32,reviewed,us,us
+2018-07-22T00:44:15.750Z,33.1029,102.4476,10,4.1,mb,,89,6.633,0.94,us,us2000gazx,2018-10-04T14:15:33.040Z,"259 km NW of Jiangyou, China",earthquake,9.2,1.8,0.139,14,reviewed,us,us
+2017-12-15T12:38:22.700Z,35.0011,101.7982,10,4.7,mb,,66,8.018,0.64,us,us2000c4tn,2018-03-06T00:49:42.040Z,"144 km WSW of Linxia Chengguanzhen, China",earthquake,7.6,1.9,0.08,47,reviewed,us,us
+2017-12-14T18:54:27.100Z,35.149,101.8832,8.62,5,mww,,25,8.044,0.8,us,us2000c4i9,2022-05-03T18:43:11.842Z,"130 km WSW of Linxia Chengguanzhen, China",earthquake,7.3,3.9,0.065,23,reviewed,us,us
+2017-12-01T17:31:32.090Z,38.6689,104.8461,10,4.2,mb,,135,9.23,0.99,us,us2000c216,2018-02-20T09:06:10.040Z,"126 km W of Yinchuan, China",earthquake,7.5,1.9,0.124,22,reviewed,us,us
+2017-11-06T21:31:11.080Z,33.1937,103.7094,10,4.8,mb,,42,5.721,0.77,us,us2000bjib,2022-08-07T20:52:12.689Z,"176 km SW of Mawu, China",earthquake,5.6,1.9,0.077,52,reviewed,us,us
+2017-11-03T13:16:57.070Z,36.6257,100.2338,16.8,4.5,mb,,154,9.993,1.05,us,us2000bmng,2018-01-24T01:25:07.040Z,"136 km W of Xining, China",earthquake,14.7,5.3,0.125,19,reviewed,us,us
+2017-10-31T13:52:21.360Z,34.9094,103.2877,10,5,mb,,68,13.122,0.54,us,us1000az11,2018-01-24T01:25:01.040Z,"77 km S of Linxia Chengguanzhen, China",earthquake,10.9,4.5,0.053,114,reviewed,us,us
+2017-10-15T10:21:00.270Z,36.3479,102.7997,12.1,4.3,mb,,75,8.247,0.88,us,us1000aup7,2018-01-11T02:22:01.040Z,"90 km NNW of Linxia Chengguanzhen, China",earthquake,11.1,5.4,0.147,13,reviewed,us,us
+2017-10-06T10:25:38.580Z,33.1791,103.7518,15,4.4,mb,,48,5.683,0.42,us,us1000arj8,2018-01-03T01:54:48.040Z,"175 km SW of Mawu, China",earthquake,4.6,5.4,0.154,12,reviewed,us,us
+2017-09-01T19:30:53.680Z,36.3666,105.9968,10,4.7,mb,,39,6.741,0.79,us,us2000adxq,2017-11-28T18:33:56.040Z,"110 km NW of Pingliang, China",earthquake,7.7,1.9,0.048,129,reviewed,us,us
+2017-08-19T11:52:13.470Z,33.0454,103.8128,10,4.4,mb,,169,5.574,0.66,us,us2000abb3,2017-11-14T01:42:15.040Z,"165 km NNW of Jiangyou, China",earthquake,9.3,2,0.189,8,reviewed,us,us
+2017-08-10T09:48:37.640Z,33.4554,103.7869,10,4.1,mb,,126,11.424,1.3,us,us2000a8ec,2017-10-25T00:38:06.040Z,"149 km SW of Mawu, China",earthquake,12.7,2,0.185,8,reviewed,us,us
+2017-08-09T21:05:57.870Z,33.3453,103.8816,10,4.6,mb,,47,11.473,0.59,us,us2000a6lx,2017-10-25T00:38:05.040Z,"153 km SW of Mawu, China",earthquake,7.7,1.9,0.066,69,reviewed,us,us
+2017-08-09T02:17:03.920Z,33.2437,103.807,10,4.8,mb,,35,11.385,0.95,us,us2000a67c,2022-05-03T19:00:27.703Z,"166 km SW of Mawu, China",earthquake,7,1.8,0.057,96,reviewed,us,us
+2017-08-09T01:32:51.880Z,33.4902,103.6565,10,4.4,mb,,130,12.95,0.74,us,us2000a82n,2017-10-25T00:38:04.040Z,"155 km SW of Mawu, China",earthquake,15,2,0.11,24,reviewed,us,us
+2017-08-09T01:22:14.550Z,33.0548,103.7684,10,4.2,mb,,76,11.307,0.59,us,us2000a82i,2017-10-25T00:38:04.040Z,"168 km NNW of Jiangyou, China",earthquake,6.1,1.9,0.132,16,reviewed,us,us
+2017-08-09T00:29:05.050Z,33.2638,103.7895,10,4.8,mb,,52,11.376,0.95,us,us2000a82j,2017-10-25T00:38:03.040Z,"165 km SW of Mawu, China",earthquake,9.1,1.8,0.061,82,reviewed,us,us
+2017-08-09T00:10:13.200Z,33.1516,103.9112,10,4.4,mb,,76,11.448,0.97,us,us2000a82k,2017-10-25T00:38:03.040Z,"169 km SSW of Mawu, China",earthquake,10.1,1.9,0.149,13,reviewed,us,us
+2017-08-08T22:49:33.220Z,33.2393,103.835,10,4.2,mb,,102,12.935,0.68,us,us2000a7cb,2017-10-25T00:38:03.040Z,"165 km SW of Mawu, China",earthquake,6.3,1.9,0.132,16,reviewed,us,us
+2017-08-08T21:37:18.570Z,33.4574,103.9507,10,4.1,mb,,75,13.136,0.62,us,us2000a644,2017-10-25T00:38:03.040Z,"139 km SW of Mawu, China",earthquake,12,1.9,0.114,21,reviewed,us,us
+2017-08-08T21:16:05.570Z,33.3015,103.3728,10,4,mb,,235,12.261,1.11,us,us2000a7c8,2017-10-25T00:38:03.040Z,"189 km SW of Mawu, China",earthquake,14.2,2,0.196,7,reviewed,us,us
+2017-08-08T16:35:20.100Z,33.048,103.7529,10,4.7,mb,,170,20.205,0.25,us,us2000a7c5,2017-10-25T00:38:03.040Z,"168 km NNW of Jiangyou, China",earthquake,13.6,1.9,0.183,9,reviewed,us,us
+2017-08-08T13:19:49.540Z,33.1926,103.8552,9,6.5,mww,,22,11.411,0.77,us,us2000a5x1,2025-03-26T13:06:18.297Z,"168 km SW of Mawu, China",earthquake,4.3,1.7,0.043,52,reviewed,us,us
+2017-07-12T10:42:19.080Z,37.7422,101.4723,10,4.7,mb,,40,10.712,0.51,us,us1000993d,2017-10-06T23:56:15.040Z,"104 km WSW of Wuwei, China",earthquake,6.7,1.9,0.057,93,reviewed,us,us
+2017-06-03T10:11:10.360Z,37.9995,103.3114,10,4.9,mb,,39,9.249,0.61,us,us20009khr,2022-05-03T18:31:13.471Z,"60 km E of Wuwei, China",earthquake,7.8,1.9,0.046,149,reviewed,us,us
+2017-05-15T16:20:00.430Z,33.0191,99.0333,16.74,4.5,mb,,51,9.326,0.89,us,us10008ska,2017-08-05T03:32:08.040Z,"272 km NE of Qamdo, China",earthquake,9,4.3,0.081,45,reviewed,us,us
+2017-01-13T11:11:53.700Z,39.1613,109.7751,10,4.2,mb,,46,5.012,1.15,us,us10007t2z,2017-04-01T00:26:11.040Z,"49 km S of Ordos, China",earthquake,9.2,2,0.132,16,reviewed,us,us
+2017-01-11T19:10:41.900Z,35.7258,109.2918,16.64,4.1,mb,,103,5.437,0.65,us,us10007vqt,2017-04-01T00:26:09.040Z,"74 km NNE of Tongchuanshi, China",earthquake,11.3,5.2,0.146,13,reviewed,us,us
+2016-12-08T00:10:29.760Z,39.0014,99.5574,10,4.8,mb,,59,10.128,0.77,us,us200081a6,2017-03-03T07:06:07.040Z,"Gansu, China",earthquake,9.7,1.9,0.135,17,reviewed,us,us
+2016-11-16T01:13:54.450Z,38.977,101.4843,25.17,4.5,mb,,117,9.545,0.93,us,us10007cuu,2017-02-09T03:02:30.040Z,"81 km NW of Jinchang, China",earthquake,12.1,5.7,0.086,39,reviewed,us,us
+2016-11-14T10:39:47.590Z,37.8064,102.3544,29.42,4.8,mb,,56,9.562,1.16,us,us100077mm,2017-02-09T03:02:26.040Z,"27 km WSW of Wuwei, China",earthquake,5.3,6.5,0.118,25,reviewed,us,us
+2016-09-17T12:32:57.420Z,38.0021,109.4904,14.41,4.1,mb,,87,5.576,0.64,us,us10006qer,2016-12-12T23:01:27.040Z,"38 km SW of Yulinshi, China",earthquake,12.2,5.6,0.135,15,reviewed,us,us
+2016-08-13T08:29:50.890Z,37.7136,101.5459,21.05,5.2,mb,,27,9.923,0.72,us,us10006djc,2016-11-15T02:21:47.040Z,"98 km WSW of Wuwei, China",earthquake,7.9,4.5,0.053,119,reviewed,us,us
+2016-07-29T20:41:06.330Z,37.0207,104.4475,14.99,4.3,mb,,64,7.932,0.73,us,us100069rl,2016-10-19T04:51:42.040Z,"58 km NNE of Baiyin, China",earthquake,10.1,5.7,0.105,26,reviewed,us,us
+2016-07-09T17:35:53.690Z,37.6293,101.5997,20.89,4.5,mb,,145,10.788,0.76,us,us20006ewd,2016-09-08T01:50:25.040Z,"96 km WSW of Wuwei, China",earthquake,13.2,5.9,0.095,32,reviewed,us,us
+2016-05-07T14:02:27.170Z,34.8922,104.7161,13.26,4,mb,,97,6.118,0.95,us,us10005fqa,2016-07-20T18:10:47.040Z,"54 km NNW of Mawu, China",earthquake,7.4,5.3,0.139,14,reviewed,us,us
+2016-04-23T11:19:48.060Z,35.6776,106.414,14.81,4,mb,,130,5.975,0.6,us,us10005dec,2022-08-02T21:45:14.326Z,"29 km WNW of Pingliang, China",earthquake,13.8,4.8,0.173,9,reviewed,us,us
+2016-03-23T18:23:28.560Z,39.8756,106.4164,10,4.1,mb,,64,7.494,1.04,us,us20005c2q,2016-06-09T21:41:57.040Z,"40 km WNW of Wuhai, China",earthquake,9.1,1.9,0.114,21,reviewed,us,us
+2016-03-21T17:12:23.910Z,35.6504,99.3585,10,4.2,mb,,62,10.057,0.93,us,us20005bgz,2016-06-09T21:41:55.040Z,"241 km WSW of Xining, China",earthquake,9.9,1.9,0.124,18,reviewed,us,us
+2016-03-21T14:06:05.070Z,35.7108,99.2689,15.1,4.9,mb,,39,9.104,0.78,us,us20005bfp,2016-06-09T21:41:54.040Z,"245 km WSW of Xining, China",earthquake,8.6,4.1,0.071,61,reviewed,us,us
+2016-01-20T17:18:25.180Z,37.6385,101.5943,10,5,mb,,156,19.987,0.52,us,us20004uqy,2016-04-06T17:30:28.040Z,"96 km WSW of Wuwei, China",earthquake,14.5,1.9,0.081,49,reviewed,us,us
+2016-01-20T17:13:13.650Z,37.6709,101.6409,9,5.9,mww,,10,9.84,0.88,us,us10004fv5,2022-08-02T06:16:08.651Z,"91 km WSW of Wuwei, China",earthquake,7.1,1.6,,,reviewed,us,us
+2016-01-17T16:29:18.400Z,34.2475,104.8359,15.32,4.2,mb,,62,5.589,0.68,us,us10004f7s,2016-04-06T17:30:24.040Z,"21 km SSW of Mawu, China",earthquake,10.5,4.4,0.11,23,reviewed,us,us
+2016-01-12T17:11:31.180Z,36.3837,106.3568,46.17,4.3,mb,,138,6.632,0.93,us,us10004dsn,2016-03-30T02:27:56.040Z,"98 km NNW of Pingliang, China",earthquake,10.7,7.1,0.111,23,reviewed,us,us
+2015-11-22T21:02:43.080Z,37.9935,100.3471,12.94,5.1,mb,,41,10.785,0.9,us,us100040dw,2022-05-03T18:41:02.930Z,"104 km S of Zhangye, China",earthquake,4.8,3.6,0.043,178,reviewed,us,us
+2015-10-21T00:36:06.440Z,38.3655,109.583,15.79,4.2,mb,,83,4.358,1.35,us,us10003rww,2016-01-15T20:51:29.040Z,"15 km WNW of Yulinshi, China",earthquake,5.9,5.9,0.186,8,reviewed,us,us
+2015-07-19T13:52:42.200Z,35.4362,104.584,44.53,4.6,mb,,113,3.838,0.72,us,us10003088,2015-10-14T21:05:44.040Z,"96 km SE of Lanzhou, China",earthquake,10.4,8.6,0.182,9,reviewed,us,us
+2015-06-09T14:46:29.950Z,33.0669,98.9486,15.42,4.7,mb,,73,9.7,0.8,us,us10002k8u,2015-08-10T13:08:27.040Z,"271 km NE of Qamdo, China",earthquake,9.5,3.9,0.115,23,reviewed,us,us
+2015-04-20T16:26:15.270Z,40.0821,106.5914,29.39,4.5,mb,,158,6.32,0.45,us,us200029ui,2015-06-26T23:15:59.040Z,"48 km NNW of Wuhai, China",earthquake,17.7,7.1,0.242,6,reviewed,us,us
+2015-04-15T07:39:27.210Z,39.7528,106.4034,10,5.4,mww,,20,6.056,0.94,us,us200026mr,2025-04-05T01:09:08.009Z,"36 km WNW of Wuhai, China",earthquake,7,1.8,,,reviewed,us,us
+2015-04-15T07:08:37.570Z,35.386,104.0004,13.1,4.5,mb,,38,4.274,0.59,us,us200026mm,2022-07-28T08:07:38.124Z,"75 km S of Lanzhou, China",earthquake,8.6,5,0.093,34,reviewed,us,us
+2015-04-09T19:37:02.520Z,34.6768,105.5812,15.19,4.2,mb,,87,2.839,0.52,us,us20002713,2015-06-22T23:18:54.040Z,"18 km NW of Tianshui, China",earthquake,10.4,4.5,0.136,15,reviewed,us,us
+2015-03-04T14:32:12.190Z,38.0134,103.956,29,4.5,mb,,112,5.655,0.71,us,usc000tuxp,2015-05-19T00:30:02.040Z,"116 km E of Wuwei, China",earthquake,10.4,5.5,0.102,28,reviewed,us,us
+2015-02-04T11:53:16.960Z,34.766,98.9802,14.87,4.7,mb,,39,8.348,0.66,us,usc000tlh2,2015-05-02T14:07:26.040Z,"Southern Qinghai, China",earthquake,8.7,4.4,0.077,60,reviewed,us,us
+2014-12-21T23:49:33.520Z,34.1675,105.1119,15.66,4,mb,,98,3.165,0.7,us,usc000tcvh,2015-03-06T02:59:09.040Z,"33 km SSE of Mawu, China",earthquake,12.7,6.8,0.259,5,reviewed,us,us
+2014-11-22T14:55:32.290Z,34.3664,102.3621,10,4.5,mb,,55,5.447,0.98,us,usb000sz0h,2015-02-18T03:30:53.040Z,"157 km SSW of Linxia Chengguanzhen, China",earthquake,5.6,1.9,0.135,17,reviewed,us,us
+2014-11-21T03:15:26.760Z,33.0825,101.3339,10,4.6,mb,,38,6.406,0.75,us,usb000syg0,2015-02-18T03:30:49.040Z,"Qinghai-Sichuan border region, China",earthquake,8.3,1.9,0.095,51,reviewed,us,us
+2014-11-14T23:03:16.340Z,37.06,103.6811,10,4.7,mb,,40,5.234,0.92,us,usc000sxfp,2015-02-12T01:42:42.040Z,"71 km NW of Baiyin, China",earthquake,7.9,1.9,0.066,73,reviewed,us,us
+2014-10-25T02:26:01.700Z,34.2509,102.348,10,4.5,mb,,27,5.457,0.63,us,usb000sqhb,2015-01-17T01:25:37.040Z,"168 km SSW of Linxia Chengguanzhen, China",earthquake,7.8,1.9,0.096,53,reviewed,us,us
+2014-10-18T02:46:23.440Z,34.0221,103.0188,10.67,4.1,mb,,46,4.903,0.61,us,usb000srzx,2015-01-15T20:03:30.040Z,"175 km S of Linxia Chengguanzhen, China",earthquake,5.4,5.4,0.139,22,reviewed,us,us
+2014-09-05T11:31:50.460Z,38.6447,102.3182,10,4.6,mb,,82,7.042,0.78,us,usb000sd0h,2014-12-05T23:36:33.040Z,"19 km NE of Jinchang, China",earthquake,9.9,1.9,0.093,36,reviewed,us,us
+2014-08-11T10:50:04.650Z,34.8385,98.9259,10,4.8,mb,,35,8.299,0.6,us,usb000s1v9,2014-11-07T21:47:39.000Z,"Southern Qinghai, China",earthquake,,1.8,0.066,75,reviewed,us,us
+2014-07-25T20:03:47.720Z,37.3037,98.9815,15.83,4.4,mb,,45,8.723,1.03,us,usb000rxc9,2014-10-25T01:49:37.000Z,"222 km SW of Zhangye, China",earthquake,,2.7,0.081,48,reviewed,us,us
+2014-06-24T23:31:16.570Z,39.3969,109.8264,10,4,mb,,122,4.93,0.92,us,usc000rljv,2014-09-19T17:23:39.000Z,"23 km S of Ordos, China",earthquake,,2,0.196,7,reviewed,us,us
+2014-05-28T16:19:34.820Z,39.0163,99.6227,19.87,4.2,mb,,107,10.092,0.83,us,usc000rf65,2014-08-26T01:21:02.000Z,"72 km W of Zhangye, China",earthquake,,5.8,0.263,6,reviewed,us,us
+2014-04-12T03:54:03.170Z,39.0875,106.0286,10,4.1,mb,,131,5.557,0.57,us,usb000qpvf,2014-07-01T02:37:58.000Z,"31 km WSW of Shitanjing, China",earthquake,,1.9,0.214,8,reviewed,us,us
+2014-04-01T09:54:53.680Z,38.9815,106.2102,39.95,4.3,mb,,147,5.401,0.45,us,usb000pmkq,2014-05-29T23:32:11.000Z,"17 km WSW of Dawukou, China",earthquake,,8.1,0.375,2,reviewed,us,us
+2014-02-27T18:53:03.450Z,39.3346,106.8249,33.52,4,mb,,83,5.554,0.89,us,usc000mz94,2014-05-13T21:36:44.000Z,"12 km NNE of Shizuishan, China",earthquake,,5.4,0.149,12,reviewed,us,us
+2014-02-22T04:56:17.540Z,37.758,102.3394,10.1,4.4,mb,,79,10.5,0.88,us,usc000mw7l,2014-05-07T00:03:06.000Z,"31 km SW of Wuwei, China",earthquake,,2.9,0.102,32,reviewed,us,us
+2014-01-24T08:54:28.760Z,39.0085,106.1022,10,4.2,mb,,134,5.461,0.54,us,usc000mka1,2014-03-27T18:15:38.000Z,"25 km W of Dawukou, China",earthquake,,1.9,0.235,5,reviewed,us,us
+2013-12-07T18:31:01.680Z,41.0155,100.1331,16.99,4.8,mb,,35,8.155,0.9,us,usb000ldf3,2014-02-15T01:32:12.000Z,"196 km NE of Jiuquan, China",earthquake,,3.9,0.052,,reviewed,us,us
+2013-10-20T10:03:36.610Z,34.3389,104.1705,15.88,4.1,mb,,73,3.951,0.84,us,usc000kpfc,2013-12-30T23:41:15.000Z,"69 km W of Mawu, China",earthquake,,3.5,0.165,,reviewed,us,us
+2013-09-19T21:37:04.250Z,37.7466,101.5133,20.5,5,mww,,21,7.064,0.73,us,usb000jwf9,2022-05-03T17:51:13.893Z,"100 km WSW of Wuwei, China",earthquake,,3.8,,,reviewed,us,us
+2013-09-16T22:43:39.130Z,39.4961,100.5614,11.06,4.9,mb,,44,8.644,1.05,us,usc000jvxk,2022-05-03T16:26:37.385Z,"63 km N of Zhangye, China",earthquake,,3.6,0.066,,reviewed,us,us
+2013-08-17T04:55:10.850Z,34.5214,104.2968,15.49,4.3,mb,,84,3.862,0.49,us,usb000jaax,2013-10-19T02:41:48.000Z,"57 km W of Mawu, China",earthquake,,4.7,0.142,,reviewed,us,us
+2013-08-14T01:46:55.580Z,39.0372,109.646,16.48,4.1,mb,,93,5.029,0.64,us,usb000j7rv,2013-10-19T02:41:41.000Z,"64 km S of Ordos, China",earthquake,,6.8,0.368,,reviewed,us,us
+2013-07-28T15:26:23.940Z,34.5437,104.2362,14.97,4.6,mb,,58,3.914,0.53,us,usc000ir55,2015-06-22T20:11:46.071Z,"63 km WNW of Mawu, China",earthquake,8.8,3.8,0.085,,reviewed,us,us
+2013-07-26T16:25:06.090Z,33.002,104.92,18.9,4.6,mb,60,56,,1.01,us,usc000ipsc,2014-11-07T01:51:20.366Z,"104 km NW of Guangyuan, China",earthquake,,4.3,,53,reviewed,us,us
+2013-07-22T07:28:08.610Z,34.5,104.153,10,4.4,mb,27,100,,0.79,us,usp000k29b,2014-11-07T01:51:19.444Z,"70 km W of Mawu, China",earthquake,,1.9,,16,reviewed,us,us
+2013-07-22T01:12:34.880Z,34.529,104.176,10.2,5.4,mwc,102,15,,0.87,us,usb000ijfc,2022-05-03T17:41:34.486Z,"68 km W of Mawu, China",earthquake,,2.3,,,reviewed,us,gcmt
+2013-07-22T00:09:42.990Z,34.551,104.392,10.1,4.9,mb,88,78,,0.77,us,usb000ijek,2022-05-03T16:24:23.451Z,"49 km WNW of Mawu, China",earthquake,,1.9,,73,reviewed,us,us
+2013-07-21T23:45:56.660Z,34.512,104.262,8,5.9,mww,276,10,,0.8,us,usb000ije3,2022-07-25T18:48:20.707Z,"60 km W of Mawu, China",earthquake,,,,,reviewed,us,us
+2013-05-08T05:53:41.130Z,36.04,99.344,10,4.3,mb,31,142,,1.21,us,usc000gqss,2014-11-07T01:50:45.624Z,"226 km WSW of Xining, China",earthquake,,1.9,,11,reviewed,us,us
+2013-04-01T09:47:32.260Z,40.406,107.088,21.7,4.2,mb,25,79,,1,us,usp000k00n,2014-11-07T01:50:27.562Z,"44 km SW of Bayan Nur, China",earthquake,,4.6,,12,reviewed,us,us
+2013-02-05T13:13:51.470Z,38.909,99.93,27.6,4.1,mb,35,69.8,,0.72,us,us2013lgag,2014-11-07T01:50:00.732Z,"45 km W of Zhangye, China",earthquake,,12.5,,12,reviewed,us,us
+2012-11-22T14:24:29.450Z,39.459,110.094,10,4,mb,15,102,,0.87,us,usp000jvyf,2014-11-07T01:49:25.602Z,"31 km ESE of Ordos, China",earthquake,,,,1,reviewed,us,us
+2012-11-20T02:24:25.920Z,38.475,106.274,23.2,4.6,mb,92,50.1,,0.93,us,usp000jvv3,2015-03-24T01:34:10.538Z,"0 km N of Yinchuan, China",earthquake,,9.2,,26,reviewed,us,us
+2012-08-27T01:42:23.680Z,35.176,99.065,10,4.2,mb,17,92.9,,1.04,us,usp000jqv6,2014-11-07T01:48:37.797Z,"291 km SW of Xining, China",earthquake,,,,2,reviewed,us,us
+2012-06-03T10:49:41.180Z,35.812,99.842,10,4.5,mb,61,89.2,,0.93,us,usp000jm93,2014-11-07T01:47:59.782Z,"194 km WSW of Xining, China",earthquake,,,,24,reviewed,us,us
+2012-05-11T10:18:10.010Z,37.735,102.048,10,5,mb,173,29.6,,0.9,us,usp000jka6,2015-03-24T01:29:18.247Z,"55 km WSW of Wuwei, China",earthquake,,,,121,reviewed,us,us
+2011-11-01T17:18:06.990Z,34.538,104.172,31.9,5,mb,179,51.7,,0.85,us,usp000ja74,2022-04-08T22:10:15.649Z,"69 km W of Mawu, China",earthquake,,7.9,,119,reviewed,us,us
+2011-08-31T01:13:55.490Z,40.079,100.926,10,4.3,mb,25,102.2,,1.05,us,usp000j79s,2014-11-07T01:45:44.989Z,"133 km NNE of Zhangye, China",earthquake,,,,8,reviewed,us,us
+2011-06-10T01:20:10.840Z,34.324,100.831,10,4.2,mb,34,66.9,,0.78,us,usp000j2xq,2014-11-07T01:45:03.953Z,"259 km SW of Linxia Chengguanzhen, China",earthquake,,,,8,reviewed,us,us
+2011-05-02T05:48:43.490Z,33.768,98.941,24.2,4.5,mb,52,60.7,,1.06,us,usp000j0w4,2014-11-07T01:44:43.406Z,"Qinghai-Sichuan border region, China",earthquake,,13.1,,19,reviewed,us,us
+2011-03-03T07:54:28.550Z,33.977,101.083,10,4.2,mb,21,58.3,,1.17,us,usp000hv9j,2014-11-07T01:43:50.904Z,"264 km SW of Linxia Chengguanzhen, China",earthquake,,,,1,reviewed,us,us
+2011-02-24T00:21:12.960Z,35.349,99.675,10,4,mb,16,111,,1.63,us,usp000hv09,2014-11-07T01:43:43.604Z,"235 km SW of Xining, China",earthquake,,0,,3,reviewed,us,us
+2011-02-23T13:32:13.040Z,34.415,103.857,12.1,4.6,mb,49,58.4,,1.14,us,usp000huze,2014-11-07T01:43:43.235Z,"97 km W of Mawu, China",earthquake,,10.3,,13,reviewed,us,us
+2010-11-20T08:39:45.820Z,37.588,102.921,39.7,4.1,mb,19,98.5,,0.8,us,usp000hpw5,2014-11-07T01:42:56.630Z,"45 km SE of Wuwei, China",earthquake,,9.8,,4,reviewed,us,us
+2010-06-22T08:46:01.830Z,38.362,106.357,17,4.6,mb,48,50.6,,1.1,us,usp000hecf,2014-11-07T01:41:43.511Z,"13 km SSE of Yinchuan, China",earthquake,,,,21,reviewed,us,us
+2010-06-20T11:03:20.590Z,39.891,106.44,31.6,4.4,mb,32,79.5,,0.78,us,usp000hea8,2014-11-07T01:41:43.224Z,"39 km NW of Wuhai, China",earthquake,,14,,13,reviewed,us,us
+2009-11-21T07:51:04.370Z,38.268,106.572,36.5,4.8,mb,63,63.7,,0.69,us,usp000h49c,2022-07-15T21:30:38.642Z,"34 km SE of Yinchuan, China",earthquake,,5.8,,29,reviewed,us,us
+2009-11-20T22:54:19.360Z,37.157,105.978,10,4.2,mb,27,66.9,,0.97,us,usp000h48v,2014-11-07T01:40:07.834Z,"147 km S of Yinchuan, China",earthquake,,,,5,reviewed,us,us
+2009-11-04T23:31:31.870Z,34.532,109.242,10,4.8,mb,39,84.7,,0.57,us,usp000h3rf,2014-11-07T01:40:04.366Z,"14 km S of Yanliang, China",earthquake,,,,12,reviewed,us,us
+2009-10-27T07:55:02.280Z,37.125,103.754,10,4,mb,14,143,,0.72,us,usp000h3fc,2014-11-07T01:39:58.783Z,"74 km NNW of Baiyin, China",earthquake,,,,3,reviewed,us,us
+2009-10-23T11:32:14.240Z,34.898,99.457,38.8,5.1,mb,70,54.1,,0.62,us,usp000h3am,2014-11-07T01:39:58.020Z,"282 km SW of Xining, China",earthquake,,5.4,,17,reviewed,us,us
+2009-10-01T04:20:03.460Z,38.441,109.98,7,4,mb,14,84.1,,0.55,us,usp000h24p,2014-11-07T01:39:49.097Z,"26 km NE of Yulinshi, China",earthquake,,21.4,,2,reviewed,us,us
+2009-07-16T04:44:30.630Z,38.866,101.314,15.4,5.1,mb,159,61.1,,0.53,us,usp000gzaa,2022-05-02T21:16:35.388Z,"75 km E of Zhangye, China",earthquake,,8.1,,94,reviewed,us,us
+2009-01-05T21:52:53.010Z,33.163,100.79,10.1,4.1,mb,18,62.8,,0.94,us,usp000gs85,2014-11-07T01:38:10.431Z,"Southern Qinghai, China",earthquake,,26,,4,reviewed,us,us
+2008-12-31T03:21:35.950Z,38.988,106.122,10,3.7,mb,11,149.4,,0.89,us,usp000grwb,2014-11-07T01:38:04.804Z,"24 km WSW of Dawukou, China",earthquake,,,,3,reviewed,us,us
+2008-11-24T07:23:44.800Z,36.299,106.163,10,4.2,mb,14,106.3,,1.22,us,usp000gpbc,2014-11-07T01:37:47.184Z,"Gansu-Ningxia border region, China",earthquake,,,,1,reviewed,us,us
+2008-11-03T17:06:43.310Z,33.029,105.182,10,4.3,mb,18,120.8,,0.97,us,usp000gmvf,2014-11-07T01:37:40.465Z,"88 km NW of Guangyuan, China",earthquake,,,,1,reviewed,us,us
+2008-10-03T04:02:41.710Z,35.98,106.311,10,3.9,mb,13,149.6,,1.4,us,usp000gj6y,2014-11-07T01:37:22.517Z,"59 km NW of Pingliang, China",earthquake,,,,3,reviewed,us,us
+2008-10-02T19:45:52.960Z,36.035,106.219,10,4.4,mb,33,122.4,,0.73,us,usp000gj61,2014-11-07T01:37:22.211Z,"69 km NW of Pingliang, China",earthquake,,,,11,reviewed,us,us
+2008-09-30T15:32:41.210Z,37.886,101.869,10,3.8,mb,10,119.9,,1.32,us,usp000gj18,2014-11-07T01:37:16.818Z,"67 km W of Wuwei, China",earthquake,,,,2,reviewed,us,us
+2008-09-11T17:39:01.050Z,32.911,105.629,10,5.1,mwc,254,31.4,,0.84,us,usp000ggw3,2022-05-02T19:46:51.406Z,"54 km NW of Zengjia, China",earthquake,,,,,reviewed,us,gcmt
+2008-09-08T17:41:07.390Z,35.567,99.464,10,3.6,mb,15,118.2,,0.96,us,usp000ggnw,2014-11-07T01:37:09.330Z,"237 km WSW of Xining, China",earthquake,,,,3,reviewed,us,us
+2008-09-06T17:41:09.960Z,32.977,107.133,64,4.2,mb,10,127.9,,1.7,us,usp000ggj3,2014-11-07T01:37:08.436Z,"15 km SE of Hanzhong, China",earthquake,,27.7,,3,reviewed,us,us
+2008-09-02T03:27:58.680Z,35.598,99.732,24.5,3.9,mb,17,113,,1.02,us,usp000gg6t,2014-11-07T01:37:06.201Z,"215 km WSW of Xining, China",earthquake,,24,,4,reviewed,us,us
+2008-08-28T00:04:43.650Z,37.695,101.547,10,4.1,mb,27,150.6,,0.71,us,usp000gfrs,2014-11-07T01:37:00.364Z,"98 km WSW of Wuwei, China",earthquake,,,,7,reviewed,us,us
+2008-08-03T12:04:49.270Z,32.942,105.682,10,4.5,mb,24,102,,1.1,us,usp000gdru,2014-11-07T01:36:49.546Z,"53 km NW of Zengjia, China",earthquake,,,,7,reviewed,us,us
+2008-07-22T13:36:40.470Z,32.869,105.891,10,3.7,mb,9,127.9,,1.26,us,usp000gcw2,2014-11-07T01:36:41.484Z,"33 km NW of Zengjia, China",earthquake,,,,1,reviewed,us,us
+2008-07-17T05:34:59.860Z,32.978,105.12,10,4.4,mb,11,174.1,,1.02,us,usp000gcd5,2014-11-07T01:36:39.094Z,"88 km NW of Guangyuan, China",earthquake,,,,1,reviewed,us,us
+2008-07-03T05:56:56.640Z,33.568,100.696,10,4.4,mb,8,169.7,,0.75,us,usp000gb70,2014-11-07T01:36:33.368Z,"Southern Qinghai, China",earthquake,,,,3,reviewed,us,us
+2008-06-06T00:30:41.530Z,37.165,103.282,10,3.6,mb,15,142,,0.92,us,usp000g8p6,2014-11-07T01:36:15.309Z,"102 km SE of Wuwei, China",earthquake,,,,2,reviewed,us,us
+2008-06-01T05:49:43.860Z,32.953,105.02,10,3.8,mb,12,120.3,,1.35,us,usp000g89e,2014-11-07T01:36:11.673Z,"94 km NW of Guangyuan, China",earthquake,,,,1,reviewed,us,us
+2008-05-29T00:27:42.710Z,33.023,105.981,10,3.9,mb,14,145.8,,0.65,us,usp000g80j,2014-11-07T01:36:07.469Z,"46 km NNW of Zengjia, China",earthquake,,,,2,reviewed,us,us
+2008-05-25T09:34:09.210Z,33.071,104.955,10,4.8,mb,139,27.6,,0.81,us,usp000g7ra,2022-05-02T19:40:04.044Z,"107 km NW of Guangyuan, China",earthquake,,,,82,reviewed,us,us
+2008-05-24T11:42:17.820Z,32.907,105.009,10,3.8,mb,13,175.5,,0.83,us,usp000g7n7,2014-11-07T01:36:05.285Z,"92 km NW of Guangyuan, China",earthquake,,,,2,reviewed,us,us
+2008-05-12T14:40:24.970Z,32.918,105.273,25.3,4.5,mb,18,159.3,,0.7,us,usp000g6av,2014-11-07T01:35:58.819Z,"73 km NW of Guangyuan, China",earthquake,,42.7,,3,reviewed,us,us
+2008-05-12T12:55:27.580Z,33.822,101.656,10,4.1,mb,9,183,,0.57,us,usp000g69p,2014-11-07T01:35:58.421Z,"243 km SW of Linxia Chengguanzhen, China",earthquake,,,,6,reviewed,us,us
+2008-04-21T08:35:52.820Z,39.051,102.603,10,3.8,mb,12,128.4,,0.91,us,usp000g4fs,2014-11-07T01:35:41.211Z,"70 km NNE of Jinchang, China",earthquake,,,,1,reviewed,us,us
+2008-04-20T21:42:26.560Z,38.01,101.828,24.8,4,mb,29,126.6,,0.84,us,usp000g4er,2014-11-07T01:35:41.107Z,"63 km SSW of Jinchang, China",earthquake,,18.2,,11,reviewed,us,us
+2008-04-14T23:12:36.590Z,38.936,99.15,10,3.5,mb,14,187.8,,0.44,us,usp000g3xj,2014-11-07T01:35:37.166Z,"104 km SSE of Jiuquan, China",earthquake,,,,3,reviewed,us,us
+2008-04-06T01:05:52.250Z,36.202,106.306,10,4.2,mb,38,90.7,,0.88,us,usp000g36g,2014-11-07T01:35:31.880Z,"81 km NNW of Pingliang, China",earthquake,,,,19,reviewed,us,us
+2008-04-01T00:37:22.210Z,37.969,102.157,10,3.7,mb,17,128.1,,0.88,us,usp000g2ut,2014-11-07T01:35:24.123Z,"42 km W of Wuwei, China",earthquake,,,,7,reviewed,us,us
+2008-03-30T08:32:27.070Z,37.84,101.836,10,5.1,mwc,239,43.8,,0.81,us,usp000g2q1,2022-07-13T20:27:04.500Z,"70 km W of Wuwei, China",earthquake,,,,,reviewed,us,gcmt
+2008-03-23T14:12:18.710Z,38.747,99.331,53.2,4.1,mb,31,114.9,,1.19,us,usp000g24t,2014-11-07T01:35:18.410Z,"99 km WSW of Zhangye, China",earthquake,,12.4,,14,reviewed,us,us
+2008-03-11T16:58:21.300Z,37.211,106.414,23.4,4.2,mb,36,67.9,,1,us,usp000g18a,2014-11-07T01:35:13.956Z,"140 km S of Yinchuan, China",earthquake,,20,,12,reviewed,us,us
+2008-03-04T20:40:55.610Z,35.815,103.699,10,4,mb,23,130.2,,0.82,us,usp000g0qn,2014-11-07T01:35:11.313Z,"29 km SSW of Lanzhou, China",earthquake,,,,7,reviewed,us,us
+2008-02-26T22:39:09.050Z,38.489,99.41,10,3.8,mb,15,153,,0.96,us,usp000g02f,2014-11-07T01:35:04.228Z,"103 km WSW of Zhangye, China",earthquake,,,,5,reviewed,us,us
+2008-01-17T23:07:05.740Z,38.12,100.222,42.1,4.9,mwc,110,63.6,,0.83,us,usp000fwxc,2016-11-10T01:50:45.551Z,"92 km SSW of Zhangye, China",earthquake,,5.8,,,reviewed,us,gcmt
+2008-01-05T13:45:05.660Z,33.889,102.118,35,3.9,mb,7,251.1,,1.1,us,usp000fw1d,2014-11-07T01:34:37.341Z,"214 km SSW of Linxia Chengguanzhen, China",earthquake,,,,1,reviewed,us,us
+2007-12-20T03:31:00.460Z,38.977,106.117,14.2,4.6,mb,44,64.3,,0.8,us,usp000fuv8,2014-11-07T01:34:27.203Z,"25 km WSW of Dawukou, China",earthquake,,20.1,,21,reviewed,us,us
+2007-12-05T09:32:26.570Z,40.933,105.439,26.2,4.3,mb,9,190.6,,1.01,us,usp000ftvq,2014-11-07T01:34:21.437Z,"165 km W of Bayan Nur, China",earthquake,,,,2,reviewed,us,us
+2007-11-26T21:19:14.350Z,39.236,110.032,46.9,4.3,mb,26,100.4,,1.11,us,usp000ftcg,2014-11-07T01:34:15.183Z,"46 km SSE of Ordos, China",earthquake,,16.1,,10,reviewed,us,us
+2007-10-01T00:52:07.860Z,37.928,102.006,39.2,4.6,mb,52,101.1,,0.83,us,usp000fpkb,2014-11-07T01:33:45.378Z,"55 km W of Wuwei, China",earthquake,,7.5,,19,reviewed,us,us
+2007-08-02T15:35:30.490Z,37.848,101.309,10,4.1,mb,14,126.8,,0.98,us,usp000fhqj,2014-11-07T01:33:10.843Z,"106 km SW of Jinchang, China",earthquake,,,,3,reviewed,us,us
+2007-07-22T09:34:32.180Z,38.426,101.259,10,5,mwc,160,40.4,,0.8,us,usp000fguq,2022-05-02T20:39:59.886Z,"82 km W of Jinchang, China",earthquake,,,,,reviewed,us,gcmt
+2007-06-18T04:24:00.740Z,34.013,100.922,35,4.5,mb,36,95.5,,1.21,us,usp000fe8w,2014-11-07T01:32:43.414Z,"273 km SW of Linxia Chengguanzhen, China",earthquake,,,,16,reviewed,us,us
+2007-04-26T22:20:28.230Z,33.152,104.384,35,3.8,mb,15,129.9,,1.25,us,usp000fapg,2014-11-07T01:32:17.519Z,"149 km SSW of Mawu, China",earthquake,,,,3,reviewed,us,us
+2007-02-25T20:37:43.640Z,39.656,106.652,35,3.5,mb,9,83.7,,0.49,us,usp000f5mw,2014-11-07T01:31:42.250Z,"14 km WSW of Wuhai, China",earthquake,,,,1,reviewed,us,us
+2007-02-10T23:34:41.270Z,37.62,104.512,10,3.7,mb,8,127.8,,1.5,us,usp000f4n3,2014-11-07T01:31:36.390Z,"122 km NNE of Baiyin, China",earthquake,,0,,2,reviewed,us,us
+2007-01-10T17:18:58.360Z,33.259,104.74,23.1,4.7,mb,24,159.5,,0.75,us,usp000f24j,2021-10-20T18:11:50.161Z,"130 km S of Mawu, China",earthquake,,27.5,,4,reviewed,us,us
+2007-01-09T14:49:48.860Z,37.021,103.911,20,4.5,mb,40,53.8,,1.02,us,usp000f21p,2021-10-20T18:11:39.353Z,"57 km NNW of Baiyin, China",earthquake,,0,,9,reviewed,us,us
+2006-12-25T21:01:32.640Z,33.011,102.156,20.9,4.5,mb,37,72.1,,1.01,us,usp000f0zr,2014-11-07T01:31:11.534Z,"277 km WNW of Jiangyou, China",earthquake,,13.7,,10,reviewed,us,us
+2006-11-10T21:17:09.500Z,38.552,102.056,32.2,4.2,mb,23,144.9,,0.5,us,usp000ex46,2014-11-07T01:30:47.626Z,"13 km WNW of Jinchang, China",earthquake,,14.3,,3,reviewed,us,us
+2006-10-02T05:27:43.660Z,35.632,99.546,35,4.2,mb,23,99.2,,1.23,us,usp000euat,2014-11-07T01:30:28.984Z,"227 km WSW of Xining, China",earthquake,,,,4,reviewed,us,us
+2006-07-21T02:23:04.850Z,37.162,103.944,37.9,4,mb,15,142.7,,0.54,us,usp000ep7s,2014-11-07T01:29:43.816Z,"71 km NNW of Baiyin, China",earthquake,,21.7,,6,reviewed,us,us
+2006-06-20T16:52:57.970Z,33.068,104.95,24.2,4.9,mwc,198,51.5,,0.9,us,usp000ekvx,2020-09-18T21:03:45.373Z,"107 km NW of Guangyuan, China",earthquake,,9.4,,,reviewed,us,hrv
+2006-04-10T21:48:36.460Z,33.015,103.582,35.8,3.7,mb,14,107.4,,1.09,us,usp000ee4c,2014-11-07T01:28:45.928Z,"174 km NW of Jiangyou, China",earthquake,,14.9,,1,reviewed,us,us
+2006-04-04T12:43:31.680Z,37.406,103.037,10,4.1,mb,24,122.9,,1.22,us,usp000edp7,2014-11-07T01:28:43.208Z,"67 km SSE of Wuwei, China",earthquake,,,,6,reviewed,us,us
+2006-03-26T19:20:39.760Z,33.848,104.414,10,4.7,mb,90,92.9,,1.41,us,usp000ed0r,2014-11-07T01:28:35.895Z,"79 km SW of Mawu, China",earthquake,,,,42,reviewed,us,us
+2006-03-23T06:44:17.730Z,34.798,99.433,10,4,mb,8,293,,0.35,us,usp000ecrw,2014-11-07T01:28:34.548Z,"292 km SW of Xining, China",earthquake,,0,,1,reviewed,us,us
+2006-03-06T14:57:54.730Z,39.049,101.193,10,4.2,mb,39,119.3,,0.93,us,usp000ebj4,2014-11-07T01:28:28.978Z,"65 km E of Zhangye, China",earthquake,,,,14,reviewed,us,us
+2006-01-02T06:06:36.490Z,33.439,104.768,10,4.5,mb,21,96.2,,1.01,us,usp000e7dc,2014-11-07T01:28:01.901Z,"110 km S of Mawu, China",earthquake,,0,,6,reviewed,us,us
+2005-11-25T02:00:02.860Z,38.541,98.889,10,3.5,mb,7,172.1,,0.52,us,usp000e4uu,2014-11-07T01:27:43.169Z,"137 km SSE of Jiuquan, China",earthquake,,,,1,reviewed,us,us
+2005-11-13T12:44:12.400Z,33.193,100.948,16.2,3.9,mb,16,168.9,,1.44,us,usp000e439,2014-11-07T01:27:39.121Z,"Southern Qinghai, China",earthquake,,17.8,,3,reviewed,us,us
+2005-11-10T01:15:35.460Z,40.21,100.639,10,4.4,mb,10,120.8,,0.88,us,usp000e3v7,2014-11-07T01:27:37.617Z,"142 km N of Zhangye, China",earthquake,,,,5,reviewed,us,us
+2005-09-15T08:06:26.740Z,36.677,98.769,10,4.1,mb,13,152.1,,0.68,us,usp000dzg2,2014-11-07T01:27:04.372Z,"267 km W of Xining, China",earthquake,,,,3,reviewed,us,us
+2005-09-09T05:21:42.220Z,36.599,98.701,10,3.8,mb,8,193,,0.67,us,usp000dz29,2014-11-07T01:27:02.340Z,"273 km W of Xining, China",earthquake,,,,1,reviewed,us,us
+2005-09-07T01:52:06.230Z,38.4,103.572,28.3,4.5,mb,33,114.5,,0.88,us,usp000dyww,2014-11-07T01:27:01.471Z,"97 km ENE of Wuwei, China",earthquake,,15.2,,9,reviewed,us,us
+2005-04-09T02:44:19.180Z,34.118,104.514,10,4.8,mb,62,56.6,,0.9,us,usp000dmph,2014-11-07T01:25:31.526Z,"50 km SW of Mawu, China",earthquake,,,,23,reviewed,us,us
+2005-03-25T04:15:19.380Z,40.829,107.595,10,3.8,mb,14,142.4,,0.58,us,usp000dk0a,2014-11-07T01:25:19.218Z,"20 km ENE of Bayan Nur, China",earthquake,,,,3,reviewed,us,us
+2005-02-27T13:27:36.570Z,40.738,107.909,10,4,mb,16,64.8,,1.02,us,usp000dh3d,2014-11-07T01:25:04.836Z,"44 km E of Bayan Nur, China",earthquake,,0,,2,reviewed,us,us
+2004-12-05T07:49:40.820Z,39.111,106.844,40.3,3.9,mb,17,150.2,,0.68,us,usp000da2v,2014-11-07T01:24:13.930Z,"15 km SSE of Shizuishan, China",earthquake,,11.5,,5,reviewed,us,us
+2004-11-23T09:38:19.670Z,39.979,98.97,63.4,3.9,mb,18,138.3,,1.08,us,usp000d90x,2014-11-07T01:24:04.459Z,"46 km NE of Jiuquan, China",earthquake,,12.6,,6,reviewed,us,us
+2004-11-17T19:33:55.290Z,38.63,99.507,20,3.7,mb,8,155,,1.08,us,usp000d8nu,2014-11-07T01:24:01.851Z,"88 km WSW of Zhangye, China",earthquake,,0,,3,reviewed,us,us
+2004-10-06T15:59:09.670Z,39.951,105.868,10,3.9,mb,13,147.7,,1.43,us,usp000d5w7,2014-11-07T01:23:42.680Z,"86 km WNW of Wuhai, China",earthquake,,0,,5,reviewed,us,us
+2004-10-04T05:30:22.400Z,33.257,100.959,10,4.6,mb,33,104.7,,0.87,us,usp000d5qr,2014-11-07T01:23:41.614Z,"Southern Qinghai, China",earthquake,,0,,10,reviewed,us,us
+2004-09-07T12:15:49.780Z,34.682,103.781,10,5.2,mb,108,46.1,,0.84,us,usp000d3us,2022-05-02T17:26:22.153Z,"107 km WNW of Mawu, China",earthquake,,0,,39,reviewed,us,us
+2004-08-26T13:54:30.020Z,33.804,104.972,20.7,4.6,mwc,76,53.6,,0.85,us,usp000d2wq,2016-11-10T00:43:59.205Z,"69 km S of Mawu, China",earthquake,,9.7,,,reviewed,us,hrv
+2004-08-06T04:22:08.420Z,38.064,106.276,35.8,4.5,mb,50,68.1,,0.84,us,usp000d1kr,2014-11-07T01:23:09.485Z,"44 km S of Yinchuan, China",earthquake,,9.1,,25,reviewed,us,us
+2004-08-05T21:40:02.810Z,37.774,105.833,59,4.1,mb,18,112.6,,1.39,us,usp000d1k2,2014-11-07T01:23:09.382Z,"86 km SSW of Yinchuan, China",earthquake,,13.5,,3,reviewed,us,us
+2004-07-31T18:17:05.210Z,37.066,102.061,40.4,4.2,mb,24,106,,0.55,us,usp000d179,2014-11-07T01:23:02.988Z,"55 km NNE of Xining, China",earthquake,,9.8,,12,reviewed,us,us
+2004-07-22T21:12:24.920Z,38.375,105.54,10,4,mb,9,194.4,,1.42,us,usp000d0q4,2014-11-07T01:22:57.074Z,"64 km W of Yinchuan, China",earthquake,,,,7,reviewed,us,us
+2004-07-16T13:14:24.370Z,40.3,108.955,115.3,4.2,mb,27,62.8,,1,us,usp000d09k,2014-11-07T01:22:54.667Z,"95 km WSW of Baotou, China",earthquake,,9.4,,10,reviewed,us,us
+2004-06-10T11:24:03.800Z,39.08,100.013,10,4.7,mb,42,72.4,,0.85,us,usp000cxkg,2014-11-07T01:22:35.880Z,"41 km WNW of Zhangye, China",earthquake,,,,15,reviewed,us,us
+2004-06-10T07:36:08.230Z,39.072,100.091,37.6,4.6,mb,52,99.8,,0.59,us,usp000cxjs,2014-11-07T01:22:35.688Z,"34 km WNW of Zhangye, China",earthquake,,8.3,,20,reviewed,us,us
+2004-06-06T19:47:24.290Z,39.063,100.053,29.2,4.7,mb,54,62,,0.71,us,usp000cx95,2014-11-07T01:22:34.388Z,"37 km WNW of Zhangye, China",earthquake,,11,,14,reviewed,us,us
+2004-06-05T11:40:24.270Z,39.039,100.06,10,4.8,mb,72,56.1,,0.71,us,usp000cx5v,2014-11-07T01:22:33.150Z,"35 km WNW of Zhangye, China",earthquake,,,,26,reviewed,us,us
+2004-06-02T20:21:33.690Z,39.093,100.075,12.3,4.8,mb,73,56.2,,0.8,us,usp000cwyb,2014-11-07T01:22:31.578Z,"37 km WNW of Zhangye, China",earthquake,,13.7,,27,reviewed,us,us
+2004-03-25T06:38:55.180Z,34.125,100.909,33.1,4.4,mb,15,78.5,,0.88,us,usp000cquh,2014-11-07T01:21:46.806Z,"266 km SW of Linxia Chengguanzhen, China",earthquake,,21.6,,1,reviewed,us,us
+2004-03-24T15:57:55.350Z,40.553,109.674,10,4.6,mb,12,151.9,,0.96,us,usp000cqt2,2014-11-07T01:21:46.653Z,"29 km W of Baotou, China",earthquake,,,,1,reviewed,us,us
+2004-03-04T08:15:23.020Z,34.144,100.941,21.4,4.5,mb,33,57.6,,0.59,us,usp000cp24,2014-11-07T01:21:38.140Z,"Southern Qinghai, China",earthquake,,13.1,,9,reviewed,us,us
+2004-01-02T04:18:05.470Z,38.372,101.025,25.7,4.8,mb,21,155.5,,0.59,us,usp000cgtu,2014-11-07T01:20:56.118Z,"79 km SE of Zhangye, China",earthquake,,16.7,,2,reviewed,us,us
+2003-11-13T02:35:10.340Z,34.712,103.834,10,5.1,mwc,245,35.4,,0.95,us,usp000ccrh,2022-05-02T16:53:43.649Z,"104 km WNW of Mawu, China",earthquake,,,,,reviewed,us,hrv
+2003-10-25T17:55:33.030Z,38.219,100.775,10,4.6,mb,20,119.2,,1.2,us,usp000cb98,2014-11-07T01:20:15.599Z,"84 km SSE of Zhangye, China",earthquake,,,,4,reviewed,us,us
+2003-10-25T17:43:27.540Z,38.564,100.588,10,3.9,mb,12,122.7,,1.58,us,usp000cb96,2014-11-07T01:20:15.596Z,"42 km SSE of Zhangye, China",earthquake,,,,1,reviewed,us,us
+2003-10-25T14:34:41.460Z,38.277,101.31,10,4.7,mb,31,52.7,,1.49,us,usp000cb8n,2014-11-07T01:20:15.540Z,"81 km WSW of Jinchang, China",earthquake,,,,6,reviewed,us,us
+2003-10-25T14:30:33.440Z,38.375,101.178,10,4.5,mb,34,44,,1.47,us,usp000cb8m,2014-11-07T01:20:15.536Z,"88 km SE of Zhangye, China",earthquake,,,,8,reviewed,us,us
+2003-10-25T13:25:23.070Z,38.35,101.043,10,5.2,ms,97,42.4,,0.77,us,usp000cb8c,2022-05-02T16:51:48.318Z,"82 km SE of Zhangye, China",earthquake,,,,1,reviewed,us,us
+2003-10-25T13:08:14.160Z,38.404,100.922,10,4.4,mb,12,110.3,,0.8,us,usp000cb87,2014-11-07T01:20:15.310Z,"71 km SE of Zhangye, China",earthquake,,,,1,reviewed,us,us
+2003-10-25T12:47:58.830Z,38.383,100.975,10,5.8,mwc,423,29.8,,0.8,us,usp000cb84,2022-05-02T16:51:42.118Z,"76 km SE of Zhangye, China",earthquake,,,,,reviewed,us,hrv
+2003-10-25T12:41:35.250Z,38.4,100.951,10,5.8,mwb,493,22.3,,0.85,us,usp000cb83,2022-05-02T16:51:36.403Z,"73 km SE of Zhangye, China",earthquake,,,,,reviewed,us,us
+2003-10-06T04:02:15.200Z,38.858,100.008,10,5,mb,61,59.8,,0.74,us,usp000c9rd,2014-11-07T01:20:08.898Z,"39 km WSW of Zhangye, China",earthquake,,,,25,reviewed,us,us
+2003-07-02T07:44:10.870Z,37.079,103.92,33,4.5,mb,26,87,,0.91,us,usp000c1fu,2014-11-07T01:19:05.877Z,"63 km NNW of Baiyin, China",earthquake,,,,6,reviewed,us,us
+2003-06-30T00:30:34.310Z,36.418,100.532,10,3.8,mb,8,159.3,,0.75,us,usp000c19q,2014-11-07T01:19:00.949Z,"112 km WSW of Xining, China",earthquake,,,,1,reviewed,us,us
+2003-04-23T22:37:32.090Z,33.082,108.507,33,4.6,mb,62,67,,1.05,us,usp000bvue,2014-11-07T01:18:25.345Z,"65 km NW of Ankang, China",earthquake,,,,35,reviewed,us,us
+2003-04-19T10:19:24.700Z,39.513,100.86,10,4.5,mb,15,119.3,,0.96,us,usp000bvha,2014-11-07T01:18:22.658Z,"73 km NNE of Zhangye, China",earthquake,,,,1,reviewed,us,us
+2003-04-18T10:42:24.510Z,39.426,100.714,10,4.3,mb,26,108.4,,1.09,us,usp000bvfa,2014-11-07T01:18:21.927Z,"59 km NNE of Zhangye, China",earthquake,,,,6,reviewed,us,us
+2003-01-12T11:39:27.420Z,39.417,103.269,19.6,4.3,mb,25,,,0.7,us,usp000bnep,2014-11-07T01:17:34.984Z,"137 km NE of Jinchang, China",earthquake,,,,4,reviewed,us,us
+2002-12-04T09:48:48.950Z,40.965,107.872,33,4.7,mb,10,,,1.28,us,usp000bk33,2014-11-07T01:17:18.529Z,"47 km ENE of Bayan Nur, China",earthquake,,,,1,reviewed,us,us
+2002-12-02T09:37:34.020Z,39.448,98.877,10,4.8,mb,12,,,1.38,us,usp000bjxp,2014-11-07T01:17:17.547Z,"45 km SE of Jiuquan, China",earthquake,,,,2,reviewed,us,us
+2002-11-20T13:45:03.570Z,34.072,103.129,33,4.3,mb,16,,,0.77,us,usp000bj1w,2014-11-07T01:17:09.670Z,"169 km WSW of Mawu, China",earthquake,,,,5,reviewed,us,us
+2002-10-02T06:51:08.330Z,35.761,99.116,10,4.5,mb,16,,,0.94,us,usp000bdmp,2014-11-07T01:16:40.333Z,"256 km WSW of Xining, China",earthquake,,,,3,reviewed,us,us
+2002-07-05T03:20:09.110Z,37.608,102.864,33,4.1,mb,13,,,1.05,us,usp000b7h7,2014-11-07T01:16:00.084Z,"40 km SSE of Wuwei, China",earthquake,,,,1,reviewed,us,us
+2002-06-08T01:44:16.630Z,39.112,106.543,33,3.7,mb,9,,,1.15,us,usp000b5rk,2014-11-07T01:15:47.183Z,"14 km ENE of Dawukou, China",earthquake,,,,1,reviewed,us,us
+2002-02-27T03:38:12.900Z,36.955,103.732,33,3.7,ml,9,,,1.29,us,usp000az94,2014-11-07T01:14:58.265Z,"59 km NW of Baiyin, China",earthquake,,,,,reviewed,us,bji
+2002-01-19T12:18:29.560Z,37.741,102.137,33,4.7,mb,39,,,1.21,us,usp000aws8,2014-11-07T01:14:42.856Z,"48 km WSW of Wuwei, China",earthquake,,,,12,reviewed,us,us
+2002-01-09T19:41:43.750Z,34.915,99.677,10,3.7,mb,12,,,1.09,us,usp000aw4d,2014-11-07T01:14:39.874Z,"267 km SW of Xining, China",earthquake,,,,1,reviewed,us,us
+2001-12-18T02:25:45.210Z,38.644,100.44,10,3.6,mb,12,,,1.39,us,usp000ausr,2014-11-07T01:14:29.643Z,"32 km S of Zhangye, China",earthquake,,,,1,reviewed,us,us
+2001-11-23T03:43:07.810Z,34.16,103.304,33,4.6,mb,41,,,1.1,us,usp000atb6,2014-11-07T01:14:17.623Z,"151 km WSW of Mawu, China",earthquake,,,,19,reviewed,us,us
+2001-11-19T23:57:11.600Z,40.041,104.686,33,4.8,ml,15,,,1.42,us,usp000at5t,2014-11-07T01:14:16.817Z,"168 km WNW of Shitanjing, China",earthquake,,,,,reviewed,us,bji
+2001-10-21T13:36:28.090Z,36.425,103.206,33,4.7,mb,48,,,0.9,us,usp000arbt,2014-11-07T01:14:01.342Z,"70 km NW of Lanzhou, China",earthquake,,,,29,reviewed,us,us
+2001-09-24T18:05:49.770Z,34.339,102.512,33,4.4,mb,38,,,1.17,us,usp000apqh,2014-11-07T01:13:50.403Z,"153 km SSW of Linxia Chengguanzhen, China",earthquake,,,,16,reviewed,us,us
+2001-09-21T00:28:18.510Z,39.009,101.591,33,4.3,mb,14,,,0.8,us,usp000aphm,2014-11-07T01:13:49.509Z,"77 km NW of Jinchang, China",earthquake,,,,2,reviewed,us,us
+2001-09-20T05:10:44.560Z,34.428,102.06,10,4.4,mb,19,,,1.18,us,usp000apgn,2014-11-07T01:13:49.399Z,"166 km SW of Linxia Chengguanzhen, China",earthquake,,,,9,reviewed,us,us
+2001-07-17T11:32:55.000Z,35.59,99.492,33,4.5,mb,45,,,1.28,us,usp000ajpz,2014-11-07T01:13:18.049Z,"234 km WSW of Xining, China",earthquake,,,,21,reviewed,us,us
+2001-07-07T14:45:07.380Z,37.769,102.311,33,4.2,mb,11,,,0.79,us,usp000aj5d,2014-11-07T01:13:15.691Z,"33 km WSW of Wuwei, China",earthquake,,,,2,reviewed,us,us
+2001-06-20T16:43:04.690Z,37.53,102.216,33,4.4,mb,15,,,1.01,us,usp000agzf,2014-11-07T01:13:05.527Z,"57 km SW of Wuwei, China",earthquake,,,,2,reviewed,us,us
+2001-06-20T12:27:57.340Z,35.52,99.816,33,4.7,mb,15,,,1.13,us,usp000agz6,2014-11-07T01:13:05.506Z,"213 km SW of Xining, China",earthquake,,,,1,reviewed,us,us
+2001-06-05T14:56:45.610Z,40.665,108.322,33,4.4,mb,26,,,1.23,us,usp000ag3w,2014-11-07T01:12:58.974Z,"79 km E of Bayan Nur, China",earthquake,,,,9,reviewed,us,us
+2001-05-21T15:35:12.750Z,36.817,106.507,33,4.3,mb,33,,,1.11,us,usp000afab,2014-11-07T01:12:49.512Z,"142 km N of Pingliang, China",earthquake,,,,10,reviewed,us,us
+2001-03-31T04:45:15.380Z,35.69,99.616,33,3.8,mb,7,,,1.14,us,usp000ac9n,2014-11-07T01:12:26.808Z,"218 km WSW of Xining, China",earthquake,,,,1,reviewed,us,us
+2001-03-30T16:07:28.150Z,37.463,101.457,16.4,4.1,mb,17,,,0.92,us,usp000ac8f,2014-11-07T01:12:26.668Z,"96 km NNW of Xining, China",earthquake,,,,4,reviewed,us,us
+2001-03-17T13:50:53.620Z,36.731,98.948,33,3.8,ml,12,,,1.25,us,usp000abmb,2014-11-07T01:12:22.019Z,"251 km W of Xining, China",earthquake,,,,,reviewed,us,bji
+2001-03-08T14:53:20.390Z,35.387,99.536,33,4.3,mb,23,,,1.2,us,usp000ab3s,2014-11-07T01:12:19.514Z,"242 km SW of Xining, China",earthquake,,,,7,reviewed,us,us
+2001-02-21T11:28:55.510Z,35.505,99.518,33,3.7,mb,18,,,1.15,us,usp000aa1t,2014-11-07T01:12:10.630Z,"236 km WSW of Xining, China",earthquake,,,,1,reviewed,us,us
+2000-12-26T17:43:19.530Z,37.186,104.054,33,4.2,mb,19,,,1.34,us,usp000a6s1,2014-11-07T01:11:46.510Z,"71 km N of Baiyin, China",earthquake,,,,3,reviewed,us,us
+2000-12-05T22:00:54.150Z,35.526,99.563,10,4.2,mb,16,,,1.19,us,usp000a5jq,2014-11-07T01:11:40.807Z,"232 km WSW of Xining, China",earthquake,,,,2,reviewed,us,us
+2000-12-04T00:48:18.630Z,35.414,99.402,10,4.7,mb,15,,,1.03,us,usp000a5fj,2014-11-07T01:11:39.783Z,"251 km WSW of Xining, China",earthquake,,,,1,reviewed,us,us
+2000-10-20T09:12:38.850Z,35.446,99.59,33,4.5,mb,30,,,1.08,us,usp000a247,2014-11-07T01:11:17.506Z,"235 km SW of Xining, China",earthquake,,,,8,reviewed,us,us
+2000-09-20T19:30:18.500Z,35.342,99.557,33,4.7,mb,31,,,1.04,us,usp000a0k4,2014-11-07T01:11:06.424Z,"244 km SW of Xining, China",earthquake,,,,11,reviewed,us,us
+2000-09-20T19:21:18.150Z,35.418,99.547,33,5.1,mwc,55,,,1.07,us,usp000a0k0,2022-04-29T18:53:22.750Z,"240 km SW of Xining, China",earthquake,,,,,reviewed,us,hrv
+2000-09-19T10:21:52.440Z,35.512,99.527,10,4.4,mb,17,,,1.14,us,usp000a0gw,2014-11-07T01:11:06.009Z,"235 km WSW of Xining, China",earthquake,,,,5,reviewed,us,us
+2000-09-17T20:57:45.590Z,35.622,99.552,33,4.1,mb,9,,,1.28,us,usp000a0ea,2014-11-07T01:11:05.809Z,"227 km WSW of Xining, China",earthquake,,,,2,reviewed,us,us
+2000-09-13T08:54:14.360Z,35.383,99.613,10,4.1,mb,12,,,0.69,us,usp000a06k,2014-11-07T01:11:04.809Z,"237 km SW of Xining, China",earthquake,,,,2,reviewed,us,us
+2000-09-12T06:43:09.900Z,35.356,99.367,10,4.7,mb,61,,,1.06,us,usp000a047,2014-11-07T01:11:04.573Z,"257 km SW of Xining, China",earthquake,,,,28,reviewed,us,us
+2000-09-12T03:32:32.970Z,35.454,99.53,10,4.3,mb,13,,,0.84,us,usp000a041,2014-11-07T01:11:04.564Z,"Southern Qinghai, China",earthquake,,,,1,reviewed,us,us
+2000-09-12T03:23:44.470Z,35.232,99.336,10,4.1,mb,18,,,1.18,us,usp000a040,2014-11-07T01:11:04.562Z,"267 km SW of Xining, China",earthquake,,,,6,reviewed,us,us
+2000-09-12T02:08:49.410Z,35.453,99.329,10,4.7,mb,74,,,0.98,us,usp000a03w,2014-11-07T01:11:04.550Z,"254 km WSW of Xining, China",earthquake,,,,33,reviewed,us,us
+2000-09-12T01:55:05.980Z,35.331,99.303,10,5.1,ms,128,,,1.39,us,usp000a03u,2022-04-29T19:17:27.118Z,"263 km WSW of Xining, China",earthquake,,,,47,reviewed,us,us
+2000-09-12T01:37:55.920Z,35.357,99.307,10,4.2,mb,21,,,1.37,us,usp000a03r,2014-11-07T01:11:04.528Z,"261 km WSW of Xining, China",earthquake,,,,1,reviewed,us,us
+2000-09-12T01:19:17.750Z,35.362,99.381,10,5,ms,79,,,1.23,us,usp000a03q,2014-11-07T01:11:04.520Z,"256 km SW of Xining, China",earthquake,,,,3,reviewed,us,us
+2000-09-12T00:27:58.620Z,35.389,99.343,10,6.1,mwc,432,,,0.99,us,usp000a03h,2022-04-29T19:17:25.752Z,"257 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+2000-09-01T18:42:43.380Z,37.618,103.264,33.3,4.8,mb,76,,,1.01,us,usp0009zhf,2014-11-07T01:10:59.287Z,"65 km ESE of Wuwei, China",earthquake,,9.6,,31,reviewed,us,us
+2000-06-29T02:50:17.870Z,38.161,102.468,33,4,ml,8,,,1.38,us,usp0009vc6,2014-11-07T01:10:25.810Z,"29 km NNW of Wuwei, China",earthquake,,,,,reviewed,us,bji
+2000-06-06T10:59:09.750Z,37.012,103.791,10,5.6,mwc,209,,,1.23,us,usp0009u46,2022-04-29T18:40:05.588Z,"61 km NNW of Baiyin, China",earthquake,,,,,reviewed,us,hrv
+2000-05-25T15:53:46.150Z,36.281,100.085,10,4.1,mb,,,,0.7,us,usp0009tfk,2014-11-07T01:10:11.700Z,"154 km WSW of Xining, China",earthquake,,,,3,reviewed,us,us
+2000-02-12T05:23:18.460Z,33.527,102.972,56.7,3.9,mb,,,,0.75,us,usp0009nc6,2014-11-07T01:09:30.317Z,"205 km WSW of Mawu, China",earthquake,,15.4,,3,reviewed,us,us
+1999-11-25T20:51:17.190Z,34.611,99.792,43.5,4.9,mb,,,,0.75,us,usp0009j32,2022-04-29T18:12:09.098Z,"285 km SW of Xining, China",earthquake,,7.7,,42,reviewed,us,us
+1999-09-27T11:49:16.590Z,34.617,101.436,33,5,mb,,,,0.84,us,usp0009f3s,2022-04-29T18:18:54.081Z,"194 km SW of Linxia Chengguanzhen, China",earthquake,,,,30,reviewed,us,us
+1999-09-06T04:19:46.060Z,34.663,101.257,33,4.2,mb,,,,1.04,us,usp0009e2f,2014-11-07T01:08:26.635Z,"205 km WSW of Linxia Chengguanzhen, China",earthquake,,,,3,reviewed,us,us
+1999-04-15T06:29:09.920Z,33.057,105.047,10,4.6,mb,,,,0.96,us,usp00096az,2014-11-07T01:07:28.318Z,"99 km NW of Guangyuan, China",earthquake,,,,4,reviewed,us,us
+1999-03-20T00:23:56.320Z,39.712,106.755,33,4,mb,,,,0.69,us,usp00094tu,2014-11-07T01:07:15.053Z,"6 km WNW of Wuhai, China",earthquake,,,,3,reviewed,us,us
+1999-03-17T20:00:47.820Z,37.576,105.49,33,4.5,mb,,,,1.15,us,usp00094pm,2014-11-07T01:07:14.469Z,"120 km SW of Yinchuan, China",earthquake,,,,6,reviewed,us,us
+1998-11-17T16:28:36.050Z,33.794,104.591,33,4.7,mb,,,,0.83,us,usp0008ybj,2014-11-07T01:06:27.670Z,"76 km SSW of Mawu, China",earthquake,,,,1,reviewed,us,us
+1998-11-05T16:35:27.320Z,38.772,99.599,33,4.4,mb,,,,0.92,us,usp0008xnn,2014-11-07T01:06:23.901Z,"76 km WSW of Zhangye, China",earthquake,,,,1,reviewed,us,us
+1998-08-12T10:00:13.930Z,33.998,101.823,33,4,mb,,,,0.78,us,usp0008t4y,2014-11-07T01:05:48.538Z,"218 km SW of Linxia Chengguanzhen, China",earthquake,,,,1,reviewed,us,us
+1998-07-29T01:15:22.520Z,36.734,105.426,33,4.8,mb,,,,0.92,us,usp0008sas,2014-11-07T01:05:39.253Z,"114 km E of Baiyin, China",earthquake,,,,25,reviewed,us,us
+1998-04-11T14:09:30.640Z,37.342,106.305,33,3.8,mb,,,,1.26,us,usp0008jvw,2014-11-07T01:04:58.473Z,"125 km S of Yinchuan, China",earthquake,,,,2,reviewed,us,us
+1998-03-01T14:12:00.330Z,37.514,102.343,33,3.8,mb,,,,1.36,us,usp0008gsa,2014-11-07T01:04:38.755Z,"52 km SSW of Wuwei, China",earthquake,,,,1,reviewed,us,us
+1998-01-05T01:36:44.760Z,34.445,109.065,21.8,4.3,mb,,,,1.39,us,usp0008drx,2014-11-07T01:04:17.273Z,"15 km WNW of Lintong, China",earthquake,,,,3,reviewed,us,us
+1997-12-06T04:53:01.000Z,35.576,99.232,33,4.5,mb,,,,1.4,us,usp0008c0q,2014-11-07T01:04:04.949Z,"255 km WSW of Xining, China",earthquake,,,,3,reviewed,us,us
+1997-10-21T06:32:34.760Z,41.128,107.211,24.2,4.9,mwc,,,,1.05,us,usp00089de,2016-11-09T23:46:34.208Z,"45 km NNW of Bayan Nur, China",earthquake,,,,,reviewed,us,hrv
+1997-09-08T14:54:00.820Z,39.249,100.677,33,4.7,mb,,,,0.8,us,usp00087a2,2014-11-07T01:03:27.954Z,"40 km NNE of Zhangye, China",earthquake,,,,19,reviewed,us,us
+1997-01-09T06:48:44.510Z,32.959,103.585,33,3.2,mb,,,,1.52,us,usp0007vnd,2014-11-07T01:01:56.992Z,"169 km NW of Jiangyou, China",earthquake,,,,1,reviewed,us,us
+1997-01-05T09:36:03.210Z,35.799,105.452,33,4.3,mb,,,,1.23,us,usp0007vgu,2014-11-07T01:01:56.265Z,"Gansu-Ningxia border region, China",earthquake,,,,2,reviewed,us,us
+1996-12-19T09:52:51.890Z,36.285,100.979,33,3.3,mb,,,,0.97,us,usp0007up0,2014-11-07T01:01:48.259Z,"79 km WSW of Xining, China",earthquake,,,,1,reviewed,us,us
+1996-10-03T17:28:32.570Z,34.631,98.988,33,4.7,mb,,,,0.92,us,usp0007qwn,2014-11-07T01:01:19.333Z,"Southern Qinghai, China",earthquake,,,,7,reviewed,us,us
+1996-08-11T23:50:42.190Z,38.561,105.774,33,3.9,mb,,,,1.4,us,usp0007nex,2014-11-07T01:00:58.376Z,"44 km WNW of Yinchuan, China",earthquake,,,,7,reviewed,us,us
+1996-06-01T12:49:11.980Z,37.362,102.797,10,5.2,mwc,,,,1.1,us,usp0007j0m,2022-04-29T20:20:48.097Z,"64 km SSE of Wuwei, China",earthquake,,,,,reviewed,us,hrv
+1996-05-29T19:34:28.460Z,33.796,105.775,33,3.7,mb,,,,0.8,us,usp0007hxp,2014-11-07T01:00:29.569Z,"86 km S of Beidao, China",earthquake,,,,3,reviewed,us,us
+1996-05-08T02:03:58.080Z,40.793,109.523,33,3.9,mb,,,,0.9,us,usp0007h3c,2014-11-07T01:00:25.999Z,"47 km WNW of Baotou, China",earthquake,,,,5,reviewed,us,us
+1996-05-03T03:32:47.110Z,40.774,109.661,26,6,mwc,,,,1,us,usp0007gwu,2022-04-29T17:51:24.404Z,"36 km NW of Baotou, China",earthquake,,,,,reviewed,us,hrv
+1996-01-23T15:38:16.000Z,32.981,104.642,33,4,mb,,,,1.5,us,usp0007bkd,2014-11-07T00:59:42.830Z,"125 km WNW of Guangyuan, China",earthquake,,,,3,reviewed,us,us
+1996-01-04T07:26:52.600Z,36.119,100.467,33,4.2,mb,,,,1.4,us,usp0007aar,2014-11-07T00:59:36.568Z,"128 km WSW of Xining, China",earthquake,,,,8,reviewed,us,us
+1996-01-04T03:49:27.630Z,38.738,104.604,33,4.7,mb,,,,1.1,us,usp0007aa8,2014-11-07T00:59:36.497Z,"148 km W of Yinchuan, China",earthquake,,,,50,reviewed,us,us
+1996-01-04T02:55:48.810Z,38.776,102.873,33,4.1,mb,,,,1.1,us,usp0007aa6,2014-11-07T00:59:36.494Z,"66 km ENE of Jinchang, China",earthquake,,,,5,reviewed,us,us
+1996-01-02T11:37:41.500Z,38.534,102.792,33,4.2,mb,,,,1,us,usp0007a5y,2014-11-07T00:59:35.833Z,"52 km E of Jinchang, China",earthquake,,,,17,reviewed,us,us
+1996-01-01T12:20:41.320Z,38.512,102.538,10,4,ml,,,,0.9,us,usp0007a0x,2014-11-07T00:59:34.696Z,"30 km E of Jinchang, China",earthquake,,,,,reviewed,us,bji
+1995-12-07T01:28:50.190Z,36.406,100.114,33,4,mb,,,,1.2,us,usp00078fh,2014-11-07T00:59:23.327Z,"149 km W of Xining, China",earthquake,,,,3,reviewed,us,us
+1995-11-24T18:27:50.990Z,38.442,108.785,33,3.5,ml,,,,0.2,us,usp00077ea,2014-11-07T00:59:13.543Z,"84 km W of Yulinshi, China",earthquake,,,,,reviewed,us,bji
+1995-11-11T14:29:27.040Z,34.935,104.08,10,4.3,mb,,,,1.1,us,usp00076nd,2014-11-07T00:59:09.230Z,"95 km NW of Mawu, China",earthquake,,,,7,reviewed,us,us
+1995-10-21T20:10:49.010Z,36.215,103.301,33,4.4,mb,,,,1.5,us,usp00075hn,2014-11-07T00:58:59.944Z,"51 km WNW of Lanzhou, China",earthquake,,,,2,reviewed,us,us
+1995-10-13T21:45:26.320Z,39.309,107.026,10,3.8,ml,,,,0.7,us,usp000753f,2014-11-07T00:58:57.302Z,"23 km ENE of Shizuishan, China",earthquake,,,,,reviewed,us,bji
+1995-09-07T15:06:14.410Z,40.007,106.578,10,4.1,ml,,,,1,us,usp0007322,2014-11-07T00:58:42.053Z,"41 km NNW of Wuhai, China",earthquake,,,,,reviewed,us,bji
+1995-08-26T18:57:52.540Z,41.223,105.716,33,3.9,ml,,,,1.1,us,usp00072g9,2014-11-07T00:58:35.968Z,"150 km WNW of Bayan Nur, China",earthquake,,,,,reviewed,us,bji
+1995-08-01T03:51:52.800Z,35.487,106.672,10,3.9,ml,,,,1.5,us,usp000719r,2014-11-07T00:58:27.015Z,"5 km SSW of Pingliang, China",earthquake,,,,,reviewed,us,bji
+1995-07-23T18:44:41.860Z,33.773,102.856,33,3.8,ml,,,,1.1,us,usp00070x2,2014-11-07T00:58:22.797Z,"203 km WSW of Mawu, China",earthquake,,,,,reviewed,us,bji
+1995-07-22T00:06:06.360Z,36.414,103.244,10,4.2,mb,,,,1.2,us,usp00070ux,2014-11-07T00:58:22.593Z,"66 km NW of Lanzhou, China",earthquake,,,,8,reviewed,us,us
+1995-07-21T23:10:48.420Z,36.451,103.334,10,3.5,ml,,,,0.3,us,usp00070us,2014-11-07T00:58:22.584Z,"63 km NW of Lanzhou, China",earthquake,,,,,reviewed,us,bji
+1995-07-21T22:44:04.530Z,36.427,103.123,12.8,5.6,mw,,,,1,us,usp00070uq,2022-04-29T20:10:33.956Z,"76 km WNW of Lanzhou, China",earthquake,,,,,reviewed,us,hrv
+1995-07-09T15:56:28.280Z,35.976,100.073,33,5.1,mw,,,,1.1,us,usp00070dc,2022-04-29T20:01:50.932Z,"167 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+1995-06-21T08:28:41.840Z,37.729,106.422,33,4.5,mb,,,,1.4,us,usp0006zg8,2014-11-07T00:58:10.654Z,"83 km S of Yinchuan, China",earthquake,,,,2,reviewed,us,us
+1995-06-17T15:56:50.010Z,35.236,106.754,10,3.3,ml,,,,0.6,us,usp0006z9p,2014-11-07T00:58:09.637Z,"34 km S of Pingliang, China",earthquake,,,,,reviewed,us,bji
+1995-05-23T04:24:39.110Z,37.248,104.229,33,3.4,ml,,,,0.3,us,usp0006xvv,2014-11-07T00:57:59.072Z,"77 km N of Baiyin, China",earthquake,,,,,reviewed,us,bji
+1995-05-08T18:37:33.770Z,33.329,103.592,33,4.7,mb,,,,1.2,us,usp0006x36,2014-11-07T00:57:54.020Z,"172 km SW of Mawu, China",earthquake,,,,31,reviewed,us,us
+1995-04-26T22:46:27.040Z,37.248,105.718,33,4.2,mb,,,,1,us,usp0006wdp,2014-11-07T00:57:46.500Z,"143 km SSW of Yinchuan, China",earthquake,,,,7,reviewed,us,us
+1995-03-13T02:57:19.110Z,40.738,107.239,33,4.1,ml,,,,1,us,usp0006u4c,2014-11-07T00:57:30.078Z,"12 km W of Bayan Nur, China",earthquake,,,,,reviewed,us,bji
+1995-03-13T01:58:24.680Z,40.668,106.834,33,4.4,ml,,,,1.4,us,usp0006u48,2014-11-07T00:57:30.068Z,"47 km W of Bayan Nur, China",earthquake,,,,,reviewed,us,bji
+1995-03-04T15:55:10.750Z,35.271,105.755,10,3.3,ml,,,,1.2,us,usp0006tt6,2014-11-07T00:57:28.088Z,"76 km N of Tianshui, China",earthquake,,,,,reviewed,us,bji
+1995-01-27T00:52:06.180Z,36.969,99.001,10,4.3,mb,,,,0.8,us,usp0006rxt,2014-11-07T00:57:11.139Z,"248 km W of Xining, China",earthquake,,,,12,reviewed,us,us
+1995-01-18T19:22:46.520Z,37.947,101.162,33,4.5,mb,,,,1.1,us,usp0006rjm,2014-11-07T00:57:09.462Z,"109 km SW of Jinchang, China",earthquake,,,,19,reviewed,us,us
+1994-11-23T18:37:53.920Z,36.184,99.022,33,4.7,mb,,,,1.3,us,usp0006p45,2014-11-07T00:56:50.215Z,"250 km WSW of Xining, China",earthquake,,,,33,reviewed,us,us
+1994-10-11T20:45:11.740Z,35.96,100.299,33,4.7,mb,,,,0.7,us,usp0006kze,2014-11-07T00:56:30.488Z,"150 km WSW of Xining, China",earthquake,,,,27,reviewed,us,us
+1994-10-10T14:07:57.310Z,36.063,100.159,33,5.1,mw,,,,0.9,us,usp0006kx4,2022-04-28T17:29:45.377Z,"156 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+1994-09-23T19:15:44.460Z,36.045,100.146,33,5.3,mw,,,,1.1,us,usp0006jx3,2022-04-28T17:32:43.970Z,"158 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+1994-09-20T19:14:23.550Z,32.927,101.336,33,4.6,mb,,,,1.1,us,usp0006jsd,2014-11-07T00:56:19.001Z,"Western Sichuan, China",earthquake,,,,14,reviewed,us,us
+1994-09-04T14:50:34.310Z,35.941,100.08,10.5,5.2,mw,,,,1,us,usp0006hym,2022-04-28T17:31:19.249Z,"168 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+1994-06-20T09:40:35.560Z,37.763,101.67,33,4.8,mb,,,,1,us,usp0006ekx,2014-11-07T00:55:43.721Z,"86 km WSW of Wuwei, China",earthquake,,,,40,reviewed,us,us
+1994-04-05T15:04:41.630Z,33.992,103.909,10,4,mb,,,,1.2,us,usp0006apg,2014-11-07T00:55:16.103Z,"104 km WSW of Mawu, China",earthquake,,,,1,reviewed,us,us
+1994-02-15T21:09:39.520Z,36.104,100.164,19.7,5.6,mb,,,,1.1,us,usp00068jr,2022-04-28T17:49:50.495Z,"154 km WSW of Xining, China",earthquake,,,,114,reviewed,us,us
+1994-01-31T20:48:52.160Z,40.188,110.027,10,3.6,ml,,,,1.3,us,usp00067tn,2014-11-07T00:54:51.850Z,"41 km N of Dongsheng, China",earthquake,,,,,reviewed,us,bji
+1994-01-26T21:54:18.220Z,37.918,104.086,33,4.4,mb,,,,1.4,us,usp00067gr,2014-11-07T00:54:50.820Z,"127 km E of Wuwei, China",earthquake,,,,2,reviewed,us,us
+1994-01-20T09:51:04.440Z,38.138,104.096,10,3.7,ml,,,,1.1,us,usp000671y,2014-11-07T00:54:49.230Z,"130 km E of Wuwei, China",earthquake,,,,,reviewed,us,bji
+1994-01-20T00:57:56.820Z,38.003,103.991,10,4.5,mb,,,,1.6,us,usp000670q,2014-11-07T00:54:49.055Z,"119 km E of Wuwei, China",earthquake,,,,2,reviewed,us,us
+1994-01-17T05:47:31.010Z,38.103,104.279,10,4,mb,,,,0.1,us,usp00066jx,2014-11-07T00:54:47.278Z,"145 km E of Wuwei, China",earthquake,,,,1,reviewed,us,us
+1994-01-03T05:52:27.610Z,36.028,100.104,8.2,5.7,mwb,,,,1,us,usp00065yq,2022-04-28T17:51:46.602Z,"162 km WSW of Xining, China",earthquake,,,,,reviewed,us,us
+1993-11-28T09:12:10.010Z,36.691,106.364,33,3.8,ml,,,,0.8,us,usp00064c7,2014-11-07T00:54:27.847Z,"131 km NNW of Pingliang, China",earthquake,,,,,reviewed,us,bji
+1993-11-27T04:48:16.200Z,35.844,105.554,33,4.2,mb,,,,1,us,usp00064a3,2014-11-07T00:54:27.599Z,"107 km WNW of Pingliang, China",earthquake,,,,3,reviewed,us,us
+1993-11-04T22:17:25.490Z,37.968,103.964,10,4,mb,,,,1.3,us,usp000636m,2014-11-07T00:54:21.534Z,"117 km E of Wuwei, China",earthquake,,,,1,reviewed,us,us
+1993-08-29T04:00:08.860Z,41.092,106.917,10,4.6,mb,,,,1.5,us,usp0005zdw,2014-11-07T00:53:49.646Z,"55 km NW of Bayan Nur, China",earthquake,,,,4,reviewed,us,us
+1993-08-12T00:29:33.340Z,39.294,106.505,10,4.4,mb,,,,1.1,us,usp0005yd0,2014-11-07T00:53:42.702Z,"15 km ENE of Shitanjing, China",earthquake,,,,9,reviewed,us,us
+1993-07-10T20:12:54.200Z,36.622,106.394,48.2,3.9,mb,,,,1.2,us,usp0005vxc,2014-11-07T00:53:26.964Z,"122 km NNW of Pingliang, China",earthquake,,14.6,,3,reviewed,us,us
+1993-04-12T01:02:16.900Z,38.831,106.986,10,3.3,ml,,,,1.7,us,usp0005r1h,2014-11-07T00:52:48.662Z,"48 km SSE of Shizuishan, China",earthquake,,,,,reviewed,us,bji
+1993-01-17T06:46:47.680Z,34.707,105.107,10,3.8,ml,,,,1.2,us,usp0005kvj,2014-11-07T00:52:14.713Z,"35 km NNE of Mawu, China",earthquake,,,,,reviewed,us,bji
+1993-01-17T03:59:34.800Z,34.589,105.026,10,3.2,mb,,,,1.5,us,usp0005kve,2014-11-07T00:52:14.695Z,"20 km NNE of Mawu, China",earthquake,,,,1,reviewed,us,us
+1993-01-03T00:01:54.090Z,33.881,100.667,10,4,mb,,,,0.9,us,usp0005k87,2014-11-07T00:52:09.906Z,"Southern Qinghai, China",earthquake,,,,4,reviewed,us,us
+1992-12-31T10:30:32.250Z,33.617,100.548,33,4.6,mb,,,,1.2,us,usp0005k4c,2014-11-07T00:52:06.782Z,"Southern Qinghai, China",earthquake,,,,14,reviewed,us,us
+1992-12-25T06:15:25.030Z,34.846,104.886,33,3.6,mb,,,,0.9,us,usp0005ju5,2014-11-07T00:52:05.083Z,"46 km N of Mawu, China",earthquake,,,,3,reviewed,us,us
+1992-12-14T00:56:34.460Z,36.553,105.665,10,3.9,mb,,,,1.3,us,usp0005j90,2014-11-07T00:52:02.546Z,"133 km E of Baiyin, China",earthquake,,,,2,reviewed,us,us
+1992-11-29T03:14:53.430Z,35.254,106.509,33,4,ml,,,,0.8,us,usp0005hk5,2014-11-07T00:51:55.384Z,"35 km SSW of Pingliang, China",earthquake,,,,,reviewed,us,bji
+1992-09-27T17:14:23.040Z,39.853,106.399,33,3.9,ml,,,,0.9,us,usp0005em3,2014-11-07T00:51:31.227Z,"40 km WNW of Wuhai, China",earthquake,,,,,reviewed,us,bji
+1992-09-24T06:58:17.340Z,39.333,98.946,33,4,ml,,,,0.6,us,usp0005ee9,2014-11-07T00:51:30.460Z,"58 km SE of Jiuquan, China",earthquake,,,,,reviewed,us,bji
+1992-09-18T15:11:37.950Z,37.974,102.261,10,4.2,mb,,,,1.2,us,usp0005e64,2014-11-07T00:51:29.506Z,"33 km W of Wuwei, China",earthquake,,,,5,reviewed,us,us
+1992-08-23T07:55:55.690Z,35.54,100.145,33,3.8,mb,,,,1.4,us,usp0005cxs,2014-11-07T00:51:18.055Z,"188 km SW of Xining, China",earthquake,,,,1,reviewed,us,us
+1992-08-01T06:46:51.640Z,34.659,104.596,10,4.3,mb,,,,1.3,us,usp0005btw,2014-11-07T00:51:11.068Z,"39 km NW of Mawu, China",earthquake,,,,3,reviewed,us,us
+1992-06-21T11:19:39.720Z,38.307,99.423,20,5,ms,,,,1.1,us,usp00059dj,2022-04-28T18:44:24.442Z,"113 km SW of Zhangye, China",earthquake,,,,1,reviewed,us,us
+1992-05-16T20:19:52.980Z,36.08,99.869,17.2,5,mb,,,,0.9,us,usp00057g0,2014-11-07T00:50:38.038Z,"179 km WSW of Xining, China",earthquake,,,,47,reviewed,us,us
+1992-04-28T10:54:32.230Z,41.215,106.383,33,3.8,ml,,,,1.5,us,usp00056m6,2014-11-07T00:50:30.711Z,"99 km WNW of Bayan Nur, China",earthquake,,,,,reviewed,us,bji
+1992-04-25T23:45:40.500Z,33.06,105.011,33,3.4,mb,,,,0.8,us,usp00056em,2014-11-07T00:50:30.090Z,"102 km NW of Guangyuan, China",earthquake,,,,1,reviewed,us,us
+1992-04-14T01:52:15.850Z,38.731,103.763,33,4.2,mb,,,,1.5,us,usp00055s1,2014-11-07T00:50:27.184Z,"133 km NE of Wuwei, China",earthquake,,,,1,reviewed,us,us
+1992-04-02T09:21:08.340Z,32.954,103.837,10,3.8,mb,,,,1,us,usp000557u,2014-11-07T00:50:23.554Z,"155 km NNW of Jiangyou, China",earthquake,,,,2,reviewed,us,us
+1992-03-08T19:40:52.190Z,37.741,106.161,48.2,4.5,mb,,,,1,us,usp0005413,2014-11-07T00:50:14.958Z,"81 km S of Yinchuan, China",earthquake,,8.7,,7,reviewed,us,us
+1992-01-28T04:49:32.420Z,40.087,104.785,33,3.8,ml,,,,0.9,us,usp00052bb,2014-11-07T00:49:57.259Z,"163 km NW of Shitanjing, China",earthquake,,,,,reviewed,us,bji
+1992-01-23T17:54:35.100Z,36.272,106.093,33,3.5,mb,,,,1,us,usp0005254,2014-11-07T00:49:56.275Z,"97 km NNW of Pingliang, China",earthquake,,,,1,reviewed,us,us
+1991-11-06T10:30:38.590Z,36.229,106.168,10,3.8,ml,,,,1.5,us,usp0004yva,2014-11-07T00:49:32.965Z,"Gansu-Ningxia border region, China",earthquake,,,,,reviewed,us,bji
+1991-10-31T10:29:23.430Z,39.12,99.582,33,4.3,ml,,,,1.2,us,usp0004ynn,2014-11-07T00:49:28.582Z,"78 km WNW of Zhangye, China",earthquake,,,,,reviewed,us,bji
+1991-10-29T16:30:20.260Z,37.273,106.032,33,4.6,mb,,,,1.3,us,usp0004yk5,2014-11-07T00:49:28.237Z,"134 km S of Yinchuan, China",earthquake,,,,13,reviewed,us,us
+1991-10-15T23:15:28.890Z,40.375,106.11,10,3.7,ml,,,,0.7,us,usp0004xvr,2014-11-07T00:49:24.356Z,"97 km NW of Wuhai, China",earthquake,,,,,reviewed,us,bji
+1991-10-12T12:23:47.230Z,37.791,101.176,36.2,4.3,mb,,,,1.1,us,usp0004xqu,2014-11-07T00:49:23.558Z,"119 km SW of Jinchang, China",earthquake,,14.5,,3,reviewed,us,us
+1991-10-06T12:18:12.020Z,37.677,101.437,10,4.1,mb,,,,1.3,us,usp0004xfq,2014-11-07T00:49:22.360Z,"108 km WSW of Wuwei, China",earthquake,,,,2,reviewed,us,us
+1991-10-06T09:48:49.950Z,37.145,101.357,10,4.2,mb,,,,0.7,us,usp0004xfg,2014-11-07T00:49:22.283Z,"67 km NNW of Xining, China",earthquake,,,,8,reviewed,us,us
+1991-09-30T16:33:06.280Z,37.766,101.323,20.4,5.3,mb,,,,0.9,us,usp0004x89,2022-04-28T19:04:28.853Z,"111 km SW of Jinchang, China",earthquake,,10.3,,47,reviewed,us,us
+1991-09-28T03:27:10.080Z,39.98,106.338,33,3.8,ml,,,,1.5,us,usp0004x53,2014-11-07T00:49:17.908Z,"52 km NW of Wuhai, China",earthquake,,,,,reviewed,us,bji
+1991-09-27T07:39:55.360Z,34.645,98.874,33,4.7,mb,,,,1.2,us,usp0004x3t,2014-11-07T00:49:17.625Z,"Southern Qinghai, China",earthquake,,,,10,reviewed,us,us
+1991-09-20T11:16:11.580Z,36.191,100.063,13.3,5.5,mb,,,,1,us,usp0004wu6,2022-04-28T19:04:14.808Z,"159 km WSW of Xining, China",earthquake,,,,78,reviewed,us,us
+1991-09-14T13:16:39.760Z,40.171,105.046,24.8,5.1,mb,,,,0.9,us,usp0004wmj,2022-04-28T19:04:05.488Z,"152 km NW of Shitanjing, China",earthquake,,,,53,reviewed,us,us
+1991-06-15T16:32:27.290Z,38.927,105.599,27.8,5.1,mb,,,,1.1,us,usp0004szg,2022-04-28T19:10:19.183Z,"70 km W of Dawukou, China",earthquake,,8.2,,11,reviewed,us,us
+1991-06-14T09:20:15.620Z,40.604,99.467,10,3.1,ml,,,,1.7,us,usp0004sws,2014-11-07T00:48:44.779Z,"125 km NE of Jiuquan, China",earthquake,,,,,reviewed,us,bji
+1991-05-25T01:20:20.260Z,34.721,105.143,33,4,ml,,,,1.2,us,usp0004s1y,2014-11-07T00:48:37.312Z,"38 km NNE of Mawu, China",earthquake,,,,,reviewed,us,bji
+1991-05-22T13:14:39.850Z,36.735,103.857,33,3.2,mb,,,,1.4,us,usp0004rz0,2014-11-07T00:48:36.876Z,"34 km NW of Baiyin, China",earthquake,,,,1,reviewed,us,us
+1991-04-25T23:30:46.610Z,32.932,105.356,33,4.4,ml,,,,0.3,us,usp0004qu1,2014-11-07T00:48:27.326Z,"69 km NW of Guangyuan, China",earthquake,,,,,reviewed,us,bji
+1991-03-10T16:47:13.700Z,34.029,99.568,10,4.9,mb,,,,1.1,us,usp0004nwn,2014-11-07T00:48:11.106Z,"Southern Qinghai, China",earthquake,,,,17,reviewed,us,us
+1991-03-07T05:36:28.300Z,37.537,105.537,10,4.3,mb,,,,1.5,us,usp0004ns2,2014-11-07T00:48:10.321Z,"121 km SSW of Yinchuan, China",earthquake,,,,5,reviewed,us,us
+1991-03-06T11:33:18.800Z,33.395,104.349,10,3.7,ml,,,,0.3,us,usp0004nrd,2014-11-07T00:48:10.194Z,"125 km SSW of Mawu, China",earthquake,,,,,reviewed,us,bji
+1991-02-21T01:49:34.460Z,37.993,100.438,33,4.5,mb,,,,1.5,us,usp0004n6y,2014-11-07T00:48:03.622Z,"104 km S of Zhangye, China",earthquake,,,,1,reviewed,us,us
+1991-02-16T00:19:50.600Z,33.688,104.896,33,3.8,ml,,,,0.7,us,usp0004mzs,2014-11-07T00:48:00.391Z,"81 km S of Mawu, China",earthquake,,,,,reviewed,us,bji
+1991-02-13T11:24:56.440Z,37.935,102.019,33,3.5,mb,,,,1.3,us,usp0004mwc,2014-11-07T00:47:59.715Z,"53 km W of Wuwei, China",earthquake,,,,1,reviewed,us,us
+1991-02-02T06:24:05.850Z,34.794,104.838,10,3.5,mb,,,,0.7,us,usp0004mfp,2014-11-07T00:47:56.730Z,"41 km N of Mawu, China",earthquake,,,,1,reviewed,us,us
+1991-01-24T12:07:58.050Z,34.923,104.324,33,4,mb,,,,0.8,us,usp0004m3j,2014-11-07T00:47:52.348Z,"77 km NW of Mawu, China",earthquake,,,,2,reviewed,us,us
+1991-01-13T11:53:36.720Z,40.558,105.793,16.5,5.6,ms,,,,1.1,us,usp0004kmk,2022-04-28T19:26:35.994Z,"130 km NW of Wuhai, China",earthquake,,,,2,reviewed,us,us
+1991-01-02T02:58:49.710Z,38.152,99.961,12.8,5.1,mb,,,,1.5,us,usp0004k39,2022-04-28T19:25:27.794Z,"96 km SSW of Zhangye, China",earthquake,,8.7,,23,reviewed,us,us
+1990-12-25T23:14:05.010Z,37.82,101.951,33,4.7,mb,,,,1.1,us,usp0004jsy,2014-11-07T00:47:39.421Z,"61 km WSW of Wuwei, China",earthquake,,,,12,reviewed,us,us
+1990-10-20T10:43:17.970Z,37.061,103.61,10,3.9,ml,,,,0.6,us,usp0004fz5,2014-11-07T00:47:17.683Z,"75 km NW of Baiyin, China",earthquake,,,,,reviewed,us,bji
+1990-10-20T10:08:51.430Z,37.097,103.668,10,4.3,ml,,,,1.3,us,usp0004fz4,2014-11-07T00:47:17.681Z,"75 km NW of Baiyin, China",earthquake,,,,,reviewed,us,bji
+1990-10-20T08:39:17.500Z,37.148,103.606,10.4,4.9,mb,,,,1.1,us,usp0004fyz,2022-04-28T19:36:10.187Z,"83 km NW of Baiyin, China",earthquake,,,,28,reviewed,us,us
+1990-10-20T08:07:27.590Z,37.093,103.781,11.7,5.7,mw,,,,1.4,us,usp0004fyy,2022-04-28T19:36:08.637Z,"Gansu, China",earthquake,,,,,reviewed,us,hrv
+1990-10-18T09:22:23.900Z,36.126,100.18,33,3.9,mb,,,,1.5,us,usp0004fw0,2014-11-07T00:47:17.362Z,"152 km WSW of Xining, China",earthquake,,,,1,reviewed,us,us
+1990-10-05T05:56:45.270Z,38.004,98.825,10,4,ml,,,,1,us,usp0004fcg,2014-11-07T00:47:13.743Z,"175 km SW of Zhangye, China",earthquake,,,,,reviewed,us,bji
+1990-09-17T09:22:53.340Z,35.961,100.084,16.5,4.8,mb,,,,1,us,usp0004etw,2014-11-07T00:47:07.329Z,"167 km WSW of Xining, China",earthquake,,,,19,reviewed,us,us
+1990-08-29T13:15:55.210Z,36.177,100.004,38.6,4.6,mb,,,,1.5,us,usp0004e1y,2014-11-07T00:47:00.407Z,"164 km WSW of Xining, China",earthquake,,16.5,,10,reviewed,us,us
+1990-08-14T16:10:54.880Z,36.111,100.078,33,4.6,mb,,,,1.2,us,usp0004dd7,2014-11-07T00:46:56.593Z,"161 km WSW of Xining, China",earthquake,,,,17,reviewed,us,us
+1990-07-23T02:36:44.130Z,35.973,100.153,33,4.5,mb,,,,0.7,us,usp0004cdr,2014-11-07T00:46:45.630Z,"161 km WSW of Xining, China",earthquake,,,,8,reviewed,us,us
+1990-07-19T14:02:41.470Z,35.415,99.499,33,3.8,ml,,,,0.9,us,usp0004c7t,2014-11-07T00:46:44.269Z,"243 km SW of Xining, China",earthquake,,,,,reviewed,us,bji
+1990-07-08T15:12:32.410Z,35.624,99.88,33,4.5,mb,,,,0.9,us,usp0004bj8,2014-11-07T00:46:39.596Z,"202 km SW of Xining, China",earthquake,,,,2,reviewed,us,us
+1990-06-29T03:28:49.720Z,35.783,99.935,33,3.7,ml,,,,0.2,us,usp0004b49,2014-11-07T00:46:34.303Z,"Southern Qinghai, China",earthquake,,,,,reviewed,us,bji
+1990-06-24T21:31:24.390Z,38.473,100.096,33,4.3,mb,,,,1.3,us,usp0004ayz,2014-11-07T00:46:33.751Z,"59 km SSW of Zhangye, China",earthquake,,,,2,reviewed,us,us
+1990-06-21T17:10:57.610Z,35.743,99.93,10,3.4,ml,,,,1.7,us,usp0004atn,2014-11-07T00:46:33.076Z,"191 km WSW of Xining, China",earthquake,,,,,reviewed,us,bji
+1990-06-13T16:32:57.380Z,40.002,106.232,10,4.5,mb,,,,1.3,us,usp0004af7,2014-11-07T00:46:31.191Z,"61 km NW of Wuhai, China",earthquake,,,,4,reviewed,us,us
+1990-06-12T11:43:04.290Z,36.175,99.911,32.2,4.5,mb,,,,1.4,us,usp0004ae1,2014-11-07T00:46:31.034Z,"173 km WSW of Xining, China",earthquake,,7.7,,11,reviewed,us,us
+1990-06-11T18:35:38.440Z,36.046,100.152,33,4,ml,,,,1.3,us,usp0004ad0,2014-11-07T00:46:30.940Z,"157 km WSW of Xining, China",earthquake,,,,,reviewed,us,bji
+1990-05-28T18:04:49.140Z,36.248,100.089,10,4.4,mb,,,,1.1,us,usp00049wh,2014-11-07T00:46:24.839Z,"155 km WSW of Xining, China",earthquake,,,,8,reviewed,us,us
+1990-05-20T05:47:04.990Z,36.058,100.13,15,4.8,mb,,,,1.1,us,usp00049hn,2014-11-07T00:46:23.156Z,"159 km WSW of Xining, China",earthquake,,,,30,reviewed,us,us
+1990-05-19T12:57:31.600Z,36.169,99.913,33,4,mb,,,,1.4,us,usp00049gs,2014-11-07T00:46:22.853Z,"173 km WSW of Xining, China",earthquake,,,,1,reviewed,us,us
+1990-05-16T19:52:32.490Z,40.316,103.931,10,3.4,ml,,,,0.7,us,usp00049d3,2014-11-07T00:46:22.426Z,"239 km WNW of Shitanjing, China",earthquake,,,,,reviewed,us,bji
+1990-05-15T22:29:59.300Z,36.112,100.118,14,5.3,mw,,,,1.1,us,usp00049bp,2022-04-28T19:49:10.953Z,"157 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+1990-05-15T21:37:36.100Z,35.86,99.644,10,4.2,ml,,,,1.6,us,usp00049bm,2014-11-07T00:46:22.150Z,"208 km WSW of Xining, China",earthquake,,,,,reviewed,us,bji
+1990-05-14T09:11:11.540Z,36.153,99.927,10,4.2,mb,,,,1.3,us,usp000499u,2014-11-07T00:46:21.720Z,"172 km WSW of Xining, China",earthquake,,,,3,reviewed,us,us
+1990-05-13T08:08:40.680Z,36.34,100.225,33,4.6,mb,,,,1,us,usp000498e,2014-11-07T00:46:21.584Z,"140 km WSW of Xining, China",earthquake,,,,13,reviewed,us,us
+1990-05-12T00:36:48.970Z,36.37,100.034,33,3.6,mb,,,,0.7,us,usp000496s,2014-11-07T00:46:21.359Z,"156 km W of Xining, China",earthquake,,,,1,reviewed,us,us
+1990-05-07T05:17:37.660Z,36.032,100.341,33,5.3,mw,,,,1.1,us,usp00048z5,2022-04-28T19:48:40.046Z,"143 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+1990-04-30T23:32:45.830Z,36.191,100.167,10,4.5,mb,,,,1.2,us,usp00048pn,2014-11-07T00:46:12.613Z,"150 km WSW of Xining, China",earthquake,,,,15,reviewed,us,us
+1990-04-30T15:50:32.980Z,36.34,100.265,10,4.4,mb,,,,0.6,us,usp00048p0,2014-11-07T00:46:12.541Z,"137 km WSW of Xining, China",earthquake,,,,7,reviewed,us,us
+1990-04-30T12:28:39.720Z,36.201,99.864,33,4.8,mb,,,,1.2,us,usp00048nv,2014-11-07T00:46:12.523Z,"176 km WSW of Xining, China",earthquake,,,,19,reviewed,us,us
+1990-04-28T22:09:59.920Z,36.314,100.045,10,4.5,mb,,,,0.7,us,usp00048ky,2014-11-07T00:46:12.335Z,"157 km WSW of Xining, China",earthquake,,,,16,reviewed,us,us
+1990-04-28T03:56:46.760Z,36.225,99.999,10,4.8,mb,,,,0.9,us,usp00048jy,2014-11-07T00:46:12.251Z,"163 km WSW of Xining, China",earthquake,,,,28,reviewed,us,us
+1990-04-26T17:21:16.180Z,36.05,100.062,10,4.1,mb,,,,1.6,us,usp00048h5,2014-11-07T00:46:12.044Z,"northern Qinghai, China",earthquake,,,,2,reviewed,us,us
+1990-04-26T10:15:37.060Z,36.072,99.887,10,4.6,mb,,,,1,us,usp00048gw,2014-11-07T00:46:11.980Z,"178 km WSW of Xining, China",earthquake,,,,7,reviewed,us,us
+1990-04-26T09:37:45.380Z,36.239,100.254,9.6,6.3,mb,,,,1.1,us,usp00048gv,2022-04-28T19:53:06.213Z,"141 km WSW of Xining, China",earthquake,,,,9,reviewed,us,us
+1990-04-26T09:37:15.040Z,35.986,100.245,8.1,6.5,mw,,,,1.2,us,usp00048gu,2022-04-29T20:57:28.155Z,"153 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+1990-04-26T09:37:10.940Z,36.04,100.274,10,6.3,mw,,,,1,us,usp00048gt,2022-04-29T23:41:01.938Z,"148 km WSW of Xining, China",earthquake,,,,,reviewed,us,hrv
+1990-03-09T13:59:14.500Z,39.841,106.287,33,3.6,ml,,,,1.4,us,usp00046cv,2014-11-07T00:45:54.630Z,"48 km WNW of Wuhai, China",earthquake,,,,,reviewed,us,bji
+1990-03-08T00:11:56.420Z,40.569,105.724,10,4.6,mb,,,,1,us,usp00046ad,2014-11-07T00:45:54.276Z,"135 km NW of Wuhai, China",earthquake,,,,15,reviewed,us,us
+1990-03-03T06:22:29.380Z,40.158,106.339,33,3.9,mb,,,,0.2,us,usp0004643,2014-11-07T00:45:51.500Z,"66 km NW of Wuhai, China",earthquake,,,,2,reviewed,us,us
+1989-12-29T05:49:19.140Z,39.403,107.202,33,3.8,mb,,,,1.1,us,usp00043qa,2014-11-07T00:45:24.295Z,"41 km ENE of Shizuishan, China",earthquake,,,,1,reviewed,us,us
+1989-11-02T07:22:39.090Z,36.041,106.225,10,5,mb,,,,1.1,us,usp00041mh,2014-11-07T00:45:09.546Z,"69 km NW of Pingliang, China",earthquake,,,,21,reviewed,us,us
+1989-10-25T13:06:33.700Z,36.802,103.84,33,3.9,ml,,,,1.3,us,usp000418g,2014-11-07T00:45:04.569Z,"40 km NW of Baiyin, China",earthquake,,,,,reviewed,us,bji
+1989-10-16T09:25:12.510Z,35.778,103.747,10,4.7,mb,,,,1,us,usp00040ru,2014-11-07T00:45:02.025Z,"32 km SSW of Lanzhou, China",earthquake,,,,2,reviewed,us,us
+1989-09-03T22:03:56.320Z,39.571,102.75,10,4.4,mb,,,,1.4,us,usp0003z6y,2014-11-07T00:44:49.327Z,"128 km NNE of Jinchang, China",earthquake,,,,6,reviewed,us,us
+1989-08-21T13:16:52.080Z,40.561,106.055,33,4.1,ml,,,,1.5,us,usp0003yqs,2014-11-07T00:44:44.266Z,"114 km W of Bayan Nur, China",earthquake,,,,,reviewed,us,bji
+1989-06-15T21:15:28.380Z,34.727,101.442,18.4,4.7,mb,,,,1.5,us,usp0003wa5,2014-11-07T00:44:22.854Z,"187 km WSW of Linxia Chengguanzhen, China",earthquake,,10.9,,16,reviewed,us,us
+1989-05-25T05:56:51.860Z,33.449,104.625,33,3.7,ml,,,,0.9,us,usp0003vm8,2014-11-07T00:44:14.558Z,"111 km SSW of Mawu, China",earthquake,,,,,reviewed,us,bji
+1989-05-08T05:09:57.710Z,39.5,106.491,10,3.9,mb,,,,0.5,us,usp0003v0x,2014-11-07T00:44:09.772Z,"18 km W of Wuda, China",earthquake,,,,1,reviewed,us,us
+1989-04-16T08:32:56.050Z,38.64,102.524,66.3,4.3,mb,,,,1.3,us,usp0003u0t,2014-11-07T00:44:00.295Z,"32 km ENE of Jinchang, China",earthquake,,13.3,,7,reviewed,us,us
+1989-02-24T08:46:58.730Z,40.548,109.443,10,3.6,ml,,,,0.3,us,usp0003s92,2014-11-07T00:43:38.193Z,"48 km W of Baotou, China",earthquake,,,,,reviewed,us,bji
+1989-02-23T22:00:57.830Z,40.729,109.36,10,4.1,ml,,,,1,us,usp0003s85,2014-11-07T00:43:38.101Z,"57 km WNW of Baotou, China",earthquake,,,,,reviewed,us,bji
+1989-02-09T22:31:24.400Z,38.053,106.309,10,3.2,mb,,,,1.2,us,usp0003rq4,2014-11-07T00:43:35.165Z,"46 km S of Yinchuan, China",earthquake,,,,1,reviewed,us,us
+1988-12-26T07:46:00.020Z,39.006,99.942,10,5.1,mb,,,,1.1,us,usp0003q6t,2022-04-28T20:29:57.973Z,"44 km W of Zhangye, China",earthquake,,,,34,reviewed,us,us
+1988-12-22T18:54:05.820Z,33.452,100.489,33,4,mb,,,,1.1,us,usp0003q3c,2014-11-07T00:43:18.434Z,"Southern Qinghai, China",earthquake,,,,1,reviewed,us,us
+1988-12-19T12:13:42.220Z,38.698,99.722,10,3.9,mb,,,,1.3,us,usp0003pz9,2014-11-07T00:43:17.912Z,"northern Qinghai, China",earthquake,,,,1,reviewed,us,us
+1988-12-04T02:58:14.960Z,38.449,99.604,10,4.3,mb,,,,1.4,us,usp0003pgj,2014-11-07T00:43:14.692Z,"91 km SW of Zhangye, China",earthquake,,,,3,reviewed,us,us
+1988-11-21T18:22:42.300Z,38.823,99.736,33,3.9,mb,,,,1.1,us,usp0003p25,2014-11-07T00:43:07.864Z,"63 km WSW of Zhangye, China",earthquake,,,,1,reviewed,us,us
+1988-11-21T17:46:05.400Z,38.35,99.662,33,4.8,mb,,,,1.2,us,usp0003p23,2022-04-28T20:31:08.031Z,"94 km SW of Zhangye, China",earthquake,,,,20,reviewed,us,us
+1988-10-12T23:49:38.940Z,36.217,103.286,10,4.3,ml,,,,0.9,us,usp0003ms5,2014-11-07T00:42:57.754Z,"52 km WNW of Lanzhou, China",earthquake,,,,,reviewed,us,bji
+1988-10-01T23:32:14.570Z,38.6,99.578,10,3.5,mb,,,,1.5,us,usp0003mer,2014-11-07T00:42:54.725Z,"84 km WSW of Zhangye, China",earthquake,,,,1,reviewed,us,us
+1988-09-30T23:14:11.510Z,38.757,99.693,33,4.2,mb,,,,1.4,us,usp0003mdn,2014-11-07T00:42:52.754Z,"68 km WSW of Zhangye, China",earthquake,,,,3,reviewed,us,us
+1988-06-09T17:06:15.190Z,39.91,105.764,10,3.5,ml,,,,0.4,us,usp0003gug,2014-11-07T00:42:18.623Z,"90 km NW of Shitanjing, China",earthquake,,,,,reviewed,us,bji
+1988-06-09T10:12:57.330Z,35.302,99.292,10,4.1,mb,,,,1.3,us,usp0003gu8,2014-11-07T00:42:18.596Z,"266 km SW of Xining, China",earthquake,,,,1,reviewed,us,us
+1988-06-09T09:40:26.260Z,35.398,99.556,10,4.2,mb,,,,1.3,us,usp0003gu7,2014-11-07T00:42:18.593Z,"Southern Qinghai, China",earthquake,,,,2,reviewed,us,us
+1988-04-27T05:43:46.800Z,37.354,106.651,33,3.6,ml,,,,1.8,us,usp0003feg,2014-11-07T00:41:59.363Z,"128 km SSE of Yinchuan, China",earthquake,,,,,reviewed,us,bji
+1988-04-26T15:16:26.730Z,37.993,106.418,33,3.9,ml,,,,1.5,us,usp0003fdn,2014-11-07T00:41:59.290Z,"54 km SSE of Yinchuan, China",earthquake,,,,,reviewed,us,bji
+1988-04-11T20:45:16.530Z,38.408,106.234,48.2,4.6,mb,,,,1.4,us,usp0003ey1,2014-11-07T00:41:56.937Z,"7 km SSW of Yinchuan, China",earthquake,,15.1,,2,reviewed,us,us
+1988-04-11T20:27:42.560Z,38.146,106.328,18.4,4.8,mb,,,,0.9,us,usp0003ey0,2014-11-07T00:41:56.930Z,"36 km S of Yinchuan, China",earthquake,,13.8,,20,reviewed,us,us
+1988-04-09T19:28:43.030Z,34.442,102.184,10,4,ml,,,,0.4,us,usp0003evg,2014-11-07T00:41:56.741Z,"158 km SW of Linxia Chengguanzhen, China",earthquake,,,,,reviewed,us,bji
+1988-02-04T16:52:52.580Z,36.642,106.286,10,3.8,ml,,,,1.5,us,usp0003cqu,2014-11-07T00:41:36.910Z,"127 km NNW of Pingliang, China",earthquake,,,,,reviewed,us,bji
+1988-01-25T04:41:45.520Z,38.115,106.344,33,3.7,ml,,,,1.5,us,usp0003ccf,2014-11-07T00:41:32.406Z,"39 km S of Yinchuan, China",earthquake,,,,,reviewed,us,bji
+1988-01-12T09:17:19.690Z,37.374,106.528,33,3.2,ml,,,,1.3,us,usp0003bzz,2014-11-07T00:41:30.596Z,"123 km S of Yinchuan, China",earthquake,,,,,reviewed,us,bji
+1988-01-10T07:24:35.880Z,38.171,106.358,10,5.1,mb,,,,1.2,us,usp0003bya,2022-04-28T20:55:44.384Z,"33 km SSE of Yinchuan, China",earthquake,,,,36,reviewed,us,us
+1988-01-10T00:53:04.230Z,38.147,106.319,10,4.2,mb,,,,1.2,us,usp0003bxv,2014-11-07T00:41:30.164Z,"35 km S of Yinchuan, China",earthquake,,,,3,reviewed,us,us
+1988-01-08T15:52:00.090Z,38.213,106.322,10,4.6,mb,,,,1.2,us,usp0003bwt,2014-11-07T00:41:29.810Z,"28 km S of Yinchuan, China",earthquake,,,,4,reviewed,us,us
+1988-01-06T05:47:19.840Z,34.254,108.279,10,4.7,mb,,,,1.3,us,usp0003buv,2014-11-07T00:41:29.251Z,"38 km WNW of Yuxia, China",earthquake,,,,1,reviewed,us,us
+1988-01-06T00:58:31.400Z,37.96,106.662,10,3.9,ml,,,,1.1,us,usp0003bup,2014-11-07T00:41:29.215Z,"65 km SSE of Yinchuan, China",earthquake,,,,,reviewed,us,bji
+1988-01-04T20:51:26.390Z,38.041,106.347,10,3.7,ml,,,,0.5,us,usp0003btn,2014-11-07T00:41:29.052Z,"47 km S of Yinchuan, China",earthquake,,,,,reviewed,us,bji
+1988-01-03T21:32:25.300Z,38.111,106.336,14.3,5.2,mw,,,,1,us,usp0003bsr,2022-04-28T20:55:28.926Z,"40 km S of Yinchuan, China",earthquake,,,,,reviewed,us,hrv
+1987-12-15T12:58:00.310Z,37.572,102.698,33,4.5,mb,,,,0.9,us,usp0003ba8,2014-11-07T00:41:23.822Z,"39 km S of Wuwei, China",earthquake,,,,3,reviewed,us,us
+1987-10-24T19:12:34.420Z,34.083,105.338,33,4.7,mb,,,,1.2,us,usp00039jr,2014-11-07T00:41:06.507Z,"54 km SE of Mawu, China",earthquake,,,,20,reviewed,us,us
+1987-10-11T01:48:41.020Z,38.135,102.099,33,4,ml,,,,0.1,us,usp000395e,2014-11-07T00:41:04.705Z,"41 km SSW of Jinchang, China",earthquake,,,,,reviewed,us,bji
+1987-09-12T00:40:10.520Z,38.772,100.072,17,4.6,mb,,,,1.5,us,usp00038az,2014-11-07T00:40:56.058Z,"37 km WSW of Zhangye, China",earthquake,,14.2,,8,reviewed,us,us
+1987-08-11T07:59:29.740Z,38.263,106.364,33,3.6,ml,,,,0.8,us,usp00037er,2014-11-07T00:40:48.081Z,"24 km SSE of Yinchuan, China",earthquake,,,,,reviewed,us,bji
+1987-08-10T12:46:37.200Z,38.006,106.531,10,4.7,mb,,,,1.4,us,usp00037e1,2014-11-07T00:40:47.970Z,"56 km SSE of Yinchuan, China",earthquake,,,,10,reviewed,us,us
+1987-08-10T12:26:47.850Z,37.994,106.621,10,4.6,mb,,,,1.3,us,usp00037e0,2014-11-07T00:40:47.966Z,"60 km SSE of Yinchuan, China",earthquake,,,,13,reviewed,us,us
+1987-08-10T12:12:14.140Z,38.118,106.357,10,5.3,mw,,,,1.3,us,usp00037dz,2022-04-27T21:37:34.510Z,"39 km S of Yinchuan, China",earthquake,,,,,reviewed,us,hrv
+1987-06-28T01:16:38.290Z,37.678,101.595,26.2,4.9,mb,,,,1,us,usp000365a,2022-04-27T21:45:00.876Z,"northern Qinghai, China",earthquake,,6.5,,36,reviewed,us,us
+1987-06-26T23:19:10.360Z,36.79,101.637,33,4.2,ml,,,,1.1,us,usp000363u,2014-11-07T00:40:34.119Z,"21 km NNW of Xining, China",earthquake,,,,,reviewed,us,bji
+1987-05-31T23:38:40.050Z,36.236,102.788,33,4.4,mb,,,,1.2,us,usp00035e8,2020-08-28T21:19:42.279Z,"80 km NNW of Linxia Chengguanzhen, China",earthquake,,,,6,reviewed,us,us
+1987-05-05T04:04:07.310Z,34.517,104.404,33,3.8,ml,,,,0.3,us,usp00034qu,2014-11-07T00:40:22.564Z,"47 km WNW of Mawu, China",earthquake,,,,,reviewed,us,bji
+1987-03-28T16:02:17.390Z,33.908,103.116,33,4.2,ml,,,,0.5,us,usp00033qr,2014-11-07T00:40:07.530Z,"175 km WSW of Mawu, China",earthquake,,,,,reviewed,us,bji
+1987-03-03T01:27:29.980Z,34.37,104.011,33,4.3,mb,,,,1.7,us,usp00032y2,2014-11-07T00:39:59.165Z,"83 km W of Mawu, China",earthquake,,,,1,reviewed,us,us
+1987-02-28T17:23:05.360Z,39.88,106.368,33,4.7,ml,,,,1,us,usp00032vt,2014-11-07T00:39:54.605Z,"44 km WNW of Wuhai, China",earthquake,,,,,reviewed,us,bji
+1987-01-07T18:19:08.800Z,34.259,103.405,33,5.4,mw,,,,1,us,usp00031fv,2022-04-27T21:54:43.074Z,"140 km W of Mawu, China",earthquake,,,,,reviewed,us,hrv
+1986-12-30T08:09:04.710Z,36.35,106.055,33,3.6,mb,,,,1.1,us,usp000319f,2014-11-07T00:39:32.476Z,"106 km NNW of Pingliang, China",earthquake,,,,1,reviewed,us,us
+1986-11-21T12:13:18.820Z,37.984,106.334,33,4.1,mb,,,,1.2,us,usp000308d,2014-11-07T00:39:22.023Z,"53 km S of Yinchuan, China",earthquake,,,,2,reviewed,us,us
+1986-11-01T20:34:02.330Z,33.522,103.475,33,3.2,mb,,,,1.3,us,usp0002zk9,2014-11-07T00:39:16.885Z,"Sichuan-Gansu border region, China",earthquake,,,,1,reviewed,us,us
+1986-09-16T23:49:48.850Z,37.898,101.625,10,4.4,mb,,,,1.6,us,usp0002y5b,2014-11-07T00:39:01.236Z,"83 km SW of Jinchang, China",earthquake,,,,1,reviewed,us,us
+1986-09-16T21:52:35.310Z,37.76,101.726,19.2,5.3,mb,,,,1,us,usp0002y5a,2022-04-27T22:05:43.106Z,"81 km WSW of Wuwei, China",earthquake,,6.3,,41,reviewed,us,us
+1986-09-16T20:11:25.780Z,37.75,101.636,18.4,5.3,mb,,,,1.1,us,usp0002y57,2022-04-27T22:05:40.166Z,"89 km WSW of Wuwei, China",earthquake,,5.5,,52,reviewed,us,us
+1986-08-28T21:47:01.010Z,37.863,101.858,10,4.2,mb,,,,1.2,us,usp0002xmk,2014-11-07T00:38:54.000Z,"68 km W of Wuwei, China",earthquake,,,,1,reviewed,us,us
+1986-08-28T12:58:07.370Z,37.697,101.744,10,4.5,mb,,,,1.2,us,usp0002xm8,2014-11-07T00:38:53.960Z,"82 km WSW of Wuwei, China",earthquake,,,,2,reviewed,us,us
+1986-08-27T13:15:22.620Z,37.703,101.787,10,4.3,mb,,,,1.3,us,usp0002xkb,2014-11-07T00:38:53.884Z,"78 km WSW of Wuwei, China",earthquake,,,,6,reviewed,us,us
+1986-08-26T13:11:25.730Z,37.693,101.718,23.1,5,mb,,,,1.1,us,usp0002xje,2022-04-27T22:08:53.817Z,"84 km WSW of Wuwei, China",earthquake,,7.5,,13,reviewed,us,us
+1986-08-26T10:29:58.970Z,37.675,101.585,10,5.4,mb,,,,0.9,us,usp0002xjc,2022-04-27T22:08:52.487Z,"96 km WSW of Wuwei, China",earthquake,,,,42,reviewed,us,us
+1986-08-26T09:43:00.390Z,37.724,101.496,8,6,mw,,,,1.1,us,usp0002xjb,2022-04-27T22:08:46.165Z,"102 km WSW of Wuwei, China",earthquake,,,,,reviewed,us,hrv
+1986-06-03T02:35:10.360Z,38.542,104.053,33,4.8,mb,,,,0.6,us,usp0002uqs,2014-11-07T00:38:30.317Z,"141 km ENE of Wuwei, China",earthquake,,,,20,reviewed,us,us
+1986-05-25T17:00:38.550Z,35.415,106.881,33,4,mb,,,,1.3,us,usp0002udy,2014-11-07T00:38:25.934Z,"22 km SE of Pingliang, China",earthquake,,,,1,reviewed,us,us
+1985-11-27T07:50:21.560Z,41.103,105.056,33,4.4,mb,,,,1.3,us,usp0002n9b,2014-11-07T00:37:30.877Z,"200 km W of Bayan Nur, China",earthquake,,,,2,reviewed,us,us
+1985-08-19T14:05:32.520Z,38.595,99.484,33,4.1,mb,,,,1.3,us,usp0002hxb,2014-11-07T00:37:01.971Z,"92 km WSW of Zhangye, China",earthquake,,,,1,reviewed,us,us
+1985-06-27T04:16:57.520Z,34,104.616,33,4.3,mb,,,,1.4,us,usp0002g6p,2014-11-07T00:36:45.755Z,"54 km SSW of Mawu, China",earthquake,,,,2,reviewed,us,us
+1985-06-24T00:42:31.830Z,33.908,104.38,33,5,mb,,,,1,us,usp0002g3j,2014-11-07T00:36:45.298Z,"75 km SW of Mawu, China",earthquake,,,,15,reviewed,us,us
+1985-04-15T18:09:06.650Z,35.182,103.944,10,3.6,mb,,,,1.9,us,usp0002duk,2014-11-07T00:36:26.879Z,"81 km SE of Linxia Chengguanzhen, China",earthquake,,,,2,reviewed,us,us
+1985-02-17T16:13:29.080Z,38.07,106.294,33,4.2,mb,,,,1.2,us,usp0002bzj,2014-11-07T00:36:10.947Z,"44 km S of Yinchuan, China",earthquake,,,,2,reviewed,us,us
+1985-01-15T03:37:46.730Z,39.375,104.358,33,4.2,mb,,,,1.4,us,usp0002b1u,2014-11-07T00:36:01.898Z,"171 km W of Shitanjing, China",earthquake,,,,3,reviewed,us,us
+1985-01-08T09:33:31.240Z,38.145,106.364,33,4.1,mb,,,,1.1,us,usp0002av5,2014-11-07T00:36:00.975Z,"36 km SSE of Yinchuan, China",earthquake,,,,1,reviewed,us,us
+1984-12-07T10:21:34.430Z,37.689,102.631,33,4.6,mb,,,,1.2,us,usp00029v1,2014-11-07T00:35:50.157Z,"26 km S of Wuwei, China",earthquake,,,,6,reviewed,us,us
+1984-11-23T09:45:27.860Z,37.988,106.363,33,5.2,mb,,,,1,us,usp00029ba,2022-04-27T23:08:52.149Z,"53 km S of Yinchuan, China",earthquake,,,,50,reviewed,us,us
+1984-05-23T07:50:18.450Z,39.722,102.773,33,4.6,mb,,,,1.3,us,usp00024k4,2014-11-07T00:34:55.983Z,"144 km NNE of Jinchang, China",earthquake,,,,9,reviewed,us,us
+1984-04-06T04:02:07.930Z,37.859,102.179,33,4.4,mb,,,,1.4,us,usp00023a5,2014-11-07T00:34:44.417Z,"40 km W of Wuwei, China",earthquake,,,,6,reviewed,us,us
+1984-02-17T02:37:25.010Z,37.694,100.797,10,5.3,mb,,,,1.3,us,usp000221m,2022-04-27T23:35:31.850Z,"140 km SSE of Zhangye, China",earthquake,,,,34,reviewed,us,us
+1984-01-17T12:20:30.410Z,36.682,105.313,36.8,4.2,mb,,,,0.7,us,usp00021az,2014-11-07T00:34:23.316Z,"103 km E of Baiyin, China",earthquake,,5.7,,1,reviewed,us,us
+1984-01-05T23:33:59.410Z,37.966,102.188,12.3,5.5,mb,,,,1,us,usp0002125,2022-04-27T23:37:39.307Z,"39 km W of Wuwei, China",earthquake,,,,69,reviewed,us,us
+1983-12-13T17:47:59.480Z,38.987,100.413,33,4.4,mb,,,,0.7,us,usp00020ff,2014-11-07T00:34:15.177Z,"6 km NNW of Zhangye, China",earthquake,,,,2,reviewed,us,us
+1983-08-24T20:12:47.050Z,35.225,102,33,4.1,mb,,,,1,us,usp0001xx5,2014-11-07T00:33:40.054Z,"117 km WSW of Linxia Chengguanzhen, China",earthquake,,,,2,reviewed,us,us
+1983-08-24T13:41:37.370Z,35.521,101.851,33,4.5,mb,,,,1.5,us,usp0001xwx,2014-11-07T00:33:40.036Z,"122 km S of Xining, China",earthquake,,,,5,reviewed,us,us
+1983-07-27T00:32:03.130Z,38.512,98.94,33,4.8,mb,,,,0.9,us,usp0001x57,2014-11-07T00:33:30.778Z,"139 km WSW of Zhangye, China",earthquake,,,,17,reviewed,us,us
+1983-07-27T00:31:28.720Z,38.559,99.255,33,4.4,mb,,,,0.9,us,usp0001x56,2014-11-07T00:33:30.775Z,"112 km WSW of Zhangye, China",earthquake,,,,6,reviewed,us,us
+1983-05-16T13:18:30.620Z,38.946,99.87,26.2,4.5,mb,,,,1.3,us,usp0001vdn,2014-11-07T00:33:10.711Z,"50 km W of Zhangye, China",earthquake,,7.6,,3,reviewed,us,us
+1983-04-10T18:42:11.300Z,38.495,104.185,33,4.5,mb,,,,1.2,us,usp0001ub3,2014-11-07T00:32:58.382Z,"149 km ENE of Wuwei, China",earthquake,,,,4,reviewed,us,us
+1983-02-11T22:56:48.400Z,40.555,109.577,10,4.3,mb,,,,1.3,us,usp0001syy,2014-11-07T00:32:40.710Z,"37 km W of Baotou, China",earthquake,,,,2,reviewed,us,us
+1983-02-09T11:32:16.410Z,40.551,109.319,10,4.5,ml,,,,0.7,us,usp0001sxq,2014-11-07T00:32:39.870Z,"59 km W of Baotou, China",earthquake,,,,,reviewed,us,bji
+1983-01-17T14:15:36.260Z,40.312,107.001,33.2,4.6,mb,,,,1.1,us,usp0001sa9,2014-11-07T00:32:30.515Z,"57 km SW of Bayan Nur, China",earthquake,,6.4,,6,reviewed,us,us
+1982-07-13T22:03:14.790Z,34.178,101.547,33,4.3,mb,,,,0.7,us,usp0001ndv,2014-11-07T00:31:36.915Z,"218 km SW of Linxia Chengguanzhen, China",earthquake,,,,2,reviewed,us,us
+1982-07-10T20:34:47.670Z,33.916,100.988,33,4.7,mb,,,,0.7,us,usp0001nbt,2014-11-07T00:31:36.580Z,"275 km SW of Linxia Chengguanzhen, China",earthquake,,,,4,reviewed,us,us
+1982-06-08T09:40:51.760Z,37.713,102.521,43.6,4.5,mb,,,,1.2,us,usp0001mse,2014-11-07T00:31:26.248Z,"25 km SSW of Wuwei, China",earthquake,,8.1,,2,reviewed,us,us
+1982-05-26T16:53:02.520Z,36.179,106.322,33,3.2,mb,,,,1.5,us,usp0001mj2,2014-11-07T00:31:20.369Z,"78 km NNW of Pingliang, China",earthquake,,,,1,reviewed,us,us
+1982-04-14T06:36:56.730Z,36.785,105.55,32.8,4.9,mb,,,,1,us,usp0001kq7,2022-04-28T00:39:20.643Z,"126 km ENE of Baiyin, China",earthquake,,4.9,,34,reviewed,us,us
+1980-04-24T07:59:38.100Z,37.821,99.403,33,4.7,mb,,,,,us,usp00016uu,2022-04-28T01:40:36.087Z,"153 km SW of Zhangye, China",earthquake,,,,,reviewed,us,us
+1980-04-17T19:25:34.700Z,37.718,99.006,33,4.9,mb,,,,,us,usp00016q6,2022-04-27T23:03:15.156Z,"184 km SW of Zhangye, China",earthquake,,,,,reviewed,us,us
+1979-08-24T16:59:30.800Z,41.145,108.129,33,5.9,ms,,,,,us,usp00012kv,2022-04-27T14:58:24.767Z,"76 km NE of Bayan Nur, China",earthquake,,,,,reviewed,us,us
+1979-07-31T11:48:07.700Z,40.831,108.469,33,4.7,mb,,,,,us,usp000125z,2014-11-06T23:22:04.375Z,"91 km E of Bayan Nur, China",earthquake,,,,,reviewed,us,us
+1979-07-25T12:55:03.400Z,34.258,105.413,33,4.4,mb,,,,,us,usp0001223,2014-11-06T23:22:04.116Z,"46 km SW of Tianshui, China",earthquake,,,,,reviewed,us,us
+1978-11-16T23:06:25.500Z,38.975,101.55,33,4.5,mb,,,,,us,usp0000xg3,2014-11-06T23:21:53.836Z,"76 km NW of Jinchang, China",earthquake,,,,,reviewed,us,us
+1978-08-16T14:56:47.400Z,38.383,101.355,33,5,mb,,,,,us,usp0000w39,2022-04-27T15:29:42.198Z,"74 km W of Jinchang, China",earthquake,,,,,reviewed,us,us
+1978-02-21T12:43:13.700Z,34.119,101.351,33,4.7,mb,,,,,us,usp0000t30,2014-11-06T23:21:47.270Z,"236 km SW of Linxia Chengguanzhen, China",earthquake,,,,,reviewed,us,us
+1978-01-22T11:47:01.100Z,40.87,107.016,33,4.6,mb,,,,,us,usp0000sn9,2014-11-06T23:21:46.672Z,"34 km WNW of Bayan Nur, China",earthquake,,,,,reviewed,us,us
+1977-03-16T22:08:51.800Z,32.864,104.413,33,4.8,mb,,,,,us,usp0000my6,2022-04-27T16:33:34.210Z,"125 km NNW of Jiangyou, China",earthquake,,,,,reviewed,us,us
+1976-09-22T20:07:03.200Z,40.028,106.327,29,5.7,ms,,,,,us,usp0000jjg,2022-04-27T16:53:53.337Z,"56 km NW of Wuhai, China",earthquake,,,,,reviewed,us,us
+1976-08-19T12:49:47.700Z,32.893,104.189,33,5.4,mb,,,,,us,usp0000hyb,2022-04-27T16:55:35.852Z,"134 km NNW of Jiangyou, China",earthquake,,,,,reviewed,us,us
+1976-08-16T15:00:53.900Z,32.928,104.264,33,5,mb,,,,,us,usp0000hv9,2014-11-06T23:21:36.723Z,"135 km NNW of Jiangyou, China",earthquake,,,,,reviewed,us,us
+1974-11-16T16:25:53.800Z,33.048,103.982,33,5.2,ms,,,,,us,usp00008tk,2022-04-27T18:02:14.009Z,"158 km NNW of Jiangyou, China",earthquake,,,,,reviewed,us,us
+1974-09-23T14:51:08.800Z,33.582,102.448,33,5.1,mb,,,,,us,usp000084r,2022-04-27T18:08:57.789Z,"234 km SSW of Linxia Chengguanzhen, China",earthquake,,,,,reviewed,us,us
+1974-09-22T08:51:28.800Z,37.608,100.833,33,4.6,mb,,,,,us,usp000084b,2014-11-06T23:21:26.495Z,"136 km NW of Xining, China",earthquake,,,,,reviewed,us,us
+1974-01-15T22:50:29.900Z,32.913,104.203,33,5.7,ms,,,,,us,usp00004xz,2022-04-27T18:31:58.207Z,"136 km NNW of Jiangyou, China",earthquake,,,,,reviewed,us,us
+1973-08-11T07:15:39.700Z,32.995,104.015,33,6.1,ms,,,,,us,usp000032a,2022-04-27T18:42:43.608Z,"151 km NNW of Jiangyou, China",earthquake,,,,,reviewed,us,us
+1973-05-08T10:01:38.200Z,32.99,103.973,33,4.7,mb,,,,,us,usp00001rm,2014-11-06T23:21:12.601Z,"152 km NNW of Jiangyou, China",earthquake,,,,,reviewed,us,us
+1973-01-18T06:47:28.000Z,34.868,99.56,33,4.6,mb,,,,,us,usp000006h,2014-11-06T23:21:07.812Z,"278 km SW of Xining, China",earthquake,,,,,reviewed,us,us
+1971-06-28T05:01:47.860Z,37.94,106.097,11.9,5.41,mw,,,,,iscgem,iscgem783884,2022-04-26T21:14:39.840Z,"60 km SSW of Yinchuan, China",earthquake,,3.5,0.2,,reviewed,iscgem,iscgem
+1970-12-02T19:12:53.480Z,35.844,105.534,15,5.48,mw,,,,,iscgem,iscgem788846,2022-04-26T21:26:21.908Z,"109 km WNW of Pingliang, China",earthquake,,25,0.22,,reviewed,iscgem,iscgem
+1970-01-27T10:49:30.330Z,34.8,101.298,15,5.27,mw,,,,,iscgem,iscgem800431,2022-04-26T21:50:55.849Z,"195 km WSW of Linxia Chengguanzhen, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1968-12-22T09:06:37.380Z,36.306,101.772,25,5.62,mw,,,,,iscgem,iscgem814401,2022-04-26T22:16:31.472Z,"35 km S of Xining, China",earthquake,,3.9,0.27,,reviewed,iscgem,iscgem
+1967-10-15T21:43:54.130Z,36.762,104.99,15,5.33,mw,,,,,iscgem,iscgem830344,2022-04-26T22:46:19.209Z,"77 km ENE of Baiyin, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1964-05-31T13:19:45.000Z,35.302,103.269,10,5.18,mw,,,,,iscgem,iscgem868161,2022-04-27T00:08:33.159Z,"33 km S of Linxia Chengguanzhen, China",earthquake,,25,0.23,,reviewed,iscgem,iscgem
+1962-12-17T17:25:41.240Z,37.949,106.193,20,5.66,mw,,,,,iscgem,iscgem875806,2022-04-26T16:15:04.039Z,"58 km S of Yinchuan, China",earthquake,,3.5,0.2,,reviewed,iscgem,iscgem
+1959-08-21T07:13:27.450Z,39.22,104.281,15,5.4,mw,,,,,iscgemsup,iscgemsup882701,2022-05-09T19:37:54.396Z,"178 km W of Shitanjing, China",earthquake,,25,0.2,,reviewed,iscgemsup,iscgemsup
+1958-04-30T13:54:51.690Z,38.371,103.968,30,5.53,mw,,,,,iscgem,iscgem884290,2022-04-26T16:57:11.848Z,"127 km ENE of Wuwei, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1954-07-31T01:00:03.200Z,38.622,104.151,25,6.86,mw,,,,,iscgem,iscgem890902,2022-04-26T17:45:39.098Z,"153 km ENE of Wuwei, China",earthquake,,25,0.52,,reviewed,iscgem,iscgem
+1954-02-11T00:30:20.950Z,38.956,101.217,25,6.98,mw,,,,,iscgem,iscgem890326,2022-04-26T17:40:12.908Z,"66 km E of Zhangye, China",earthquake,,3.9,0.21,,reviewed,iscgem,iscgem
+1952-10-31T23:51:39.930Z,33.224,101.159,15,6.19,mw,,,,,iscgem,iscgem893634,2022-04-26T18:08:50.314Z,"Qinghai-Sichuan border region, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1950-06-18T12:46:27.900Z,34.95,99.768,30,5.8,mw,,,,,iscgem,iscgem895527,2022-04-26T18:25:51.408Z,"258 km SW of Xining, China",earthquake,,25,0.3,,reviewed,iscgem,iscgem
+1949-06-15T09:42:45.610Z,33.282,100.439,15,5.88,mw,,,,,iscgem,iscgem896594,2022-04-26T18:36:40.584Z,"Southern Qinghai, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1947-03-17T08:19:37.720Z,33.498,99.491,15,7.58,mw,,,,,iscgem,iscgem897783,2022-04-26T18:47:07.787Z,"Qinghai-Sichuan border region, China",earthquake,,3.6,0.4,,reviewed,iscgem,iscgem
+1940-01-10T11:17:33.810Z,35.314,99.072,15,5.96,mw,,,,,iscgem,iscgem901156,2022-04-26T19:33:20.801Z,"282 km WSW of Xining, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1938-04-10T05:05:35.920Z,35.174,99.886,15,5.74,mw,,,,,iscgem,iscgem902427,2022-04-25T20:53:48.219Z,"233 km SW of Xining, China",earthquake,,25,0.47,,reviewed,iscgem,iscgem
+1937-11-16T22:28:10.170Z,34.888,99.336,15,5.46,mw,,,,,iscgem,iscgem903345,2022-04-25T21:18:32.886Z,"291 km SW of Xining, China",earthquake,,25,0.33,,reviewed,iscgem,iscgem
+1936-08-01T06:24:30.270Z,34.029,105.736,15,6.16,mw,,,,,iscgem,iscgem903764,2022-04-25T21:25:37.714Z,"61 km S of Tianshui, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1936-02-07T08:56:29.370Z,35.388,103.147,15,6.8,mw,,,,,iscgem,iscgem903468,2022-04-25T21:20:14.481Z,"24 km SSW of Linxia Chengguanzhen, China",earthquake,,25,0.28,,reviewed,iscgem,iscgem
+1935-07-26T10:32:24.060Z,33.166,100.929,15,6.33,mw,,,,,iscgem,iscgem904432,2022-04-25T21:35:05.973Z,"Southern Qinghai, China",earthquake,,25,0.36,,reviewed,iscgem,iscgem
+1935-07-26T09:10:04.070Z,32.977,100.895,15,5.67,mw,,,,,iscgem,iscgem904431,2022-04-25T21:35:00.576Z,"Qinghai-Sichuan border region, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1934-01-20T17:56:11.170Z,41.183,108.58,15,6.35,mw,,,,,iscgem,iscgem904755,2022-05-09T22:49:02.149Z,"western Nei Mongol, China",earthquake,,25,0.46,,reviewed,iscgem,iscgem
+1931-12-06T23:00:59.560Z,34.941,101.994,15,5.88,mw,,,,,iscgem,iscgem907150,2022-04-25T22:24:00.269Z,"132 km SW of Linxia Chengguanzhen, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1930-07-23T18:53:18.330Z,36.146,107.245,15,5.61,mw,,,,,iscgem,iscgem907516,2022-04-25T22:30:41.631Z,"84 km NE of Pingliang, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1929-04-02T03:26:28.380Z,37.383,101.078,15,5.62,mw,,,,,iscgem,iscgem907989,2022-04-25T22:38:24.384Z,"103 km NW of Xining, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1928-03-07T22:43:28.610Z,37.662,102.16,15,6.31,mw,,,,,iscgem,iscgem908524,2022-04-25T22:49:02.465Z,"50 km SW of Wuwei, China",earthquake,,25,0.37,,reviewed,iscgem,iscgem
+1927-06-23T23:42:27.980Z,38.225,101.907,15,5.95,mw,,,,,iscgem,iscgem909348,2022-04-25T23:05:59.415Z,"39 km SW of Jinchang, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1927-05-24T16:01:34.150Z,37.674,102.546,15,5.62,mw,,,,,iscgem,iscgem909287,2022-04-25T23:05:31.748Z,"29 km SSW of Wuwei, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1927-05-23T23:45:06.000Z,37.59,101.753,15,5.84,mw,,,,,iscgem,iscgem909282,2022-04-25T23:05:30.641Z,"86 km WSW of Wuwei, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1927-05-23T13:51:20.060Z,37.645,101.851,15,5.96,mw,,,,,iscgem,iscgem16960039,2022-04-25T20:35:00.039Z,"75 km WSW of Wuwei, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1927-05-23T02:45:53.990Z,37.51,103.344,15,6.01,mw,,,,,iscgem,iscgem909274,2022-04-25T23:05:22.849Z,"77 km SE of Wuwei, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1927-05-22T22:32:50.180Z,37.666,102.493,15,7.7,mw,,,,,iscgem,iscgem909273,2022-04-25T23:05:21.131Z,"31 km SSW of Wuwei, China",earthquake,,25,0.3,,reviewed,iscgem,iscgem
+1927-05-22T21:43:17.180Z,36.687,102.688,15,5.69,mw,,,,,iscgem,iscgem909272,2022-04-25T23:05:20.058Z,"83 km E of Xining, China",earthquake,,25,0.2,,reviewed,iscgem,iscgem
+1921-04-12T09:36:04.310Z,36.826,100.953,15,6.21,mw,,,,,iscgem,iscgem912203,2022-04-25T23:43:28.855Z,"75 km WNW of Xining, China",earthquake,,25,0.41,,reviewed,iscgem,iscgem
+1921-01-07T09:42:26.700Z,37.622,105.48,15,5.97,mw,,,,,iscgem,iscgem912142,2022-04-25T23:42:46.596Z,"116 km SW of Yinchuan, China",earthquake,,25,0.25,,reviewed,iscgem,iscgem
+1920-12-28T03:16:42.070Z,37.418,105.424,15,6.08,mw,,,,,iscgem,iscgem912697,2022-04-25T23:50:31.666Z,"138 km SSW of Yinchuan, China",earthquake,,25,0.21,,reviewed,iscgem,iscgem
+1920-12-25T11:33:20.700Z,37.243,105.474,15,6.99,mw,,,,,iscgem,iscgem912694,2022-04-25T23:50:26.019Z,"139 km ENE of Baiyin, China",earthquake,,25,0.21,,reviewed,iscgem,iscgem
+1920-12-16T12:05:52.400Z,36.358,105.554,15,7.94,mw,,,,,iscgem,iscgem912687,2022-04-25T23:50:04.713Z,"125 km E of Baiyin, China",earthquake,,25,0.3,,reviewed,iscgem,iscgem
+1919-08-25T19:55:14.830Z,33.22,99.142,15,6.49,mw,,,,,iscgem,iscgem912902,2022-04-25T23:53:11.944Z,"296 km NE of Qamdo, China",earthquake,,25,0.42,,reviewed,iscgem,iscgem
+1918-03-22T05:53:09.600Z,39.048,104.031,15,5.92,mw,,,,,iscgemsup,iscgemsup913099,2022-05-09T18:03:24.285Z,"170 km ENE of Jinchang, China",earthquake,,25,0.2,,reviewed,iscgemsup,iscgemsup
